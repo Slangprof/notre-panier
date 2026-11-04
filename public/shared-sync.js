@@ -104,7 +104,9 @@
     try{
       const data=await requestJson('/api/bootstrap');
       households=data.households||[];
+      preferredId=preferredId||localStorage.getItem('panier-active-household');
       activeHouseholdId=preferredId&&households.some(h=>h.id===preferredId)?preferredId:(data.activeHouseholdId||households[0]?.id||null);
+      if(activeHouseholdId)localStorage.setItem('panier-active-household',activeHouseholdId);
       renderBar();
       if(!activeHouseholdId){
         setStatus('Créez votre premier foyer.');
@@ -175,11 +177,13 @@
     if(!id||id===activeHouseholdId)return;
     if(activeHouseholdId)localStorage.setItem('panier-household-'+activeHouseholdId,JSON.stringify(state));
     activeHouseholdId=id;
+    localStorage.setItem('panier-active-household',id);
     renderBar();
     setStatus('Chargement…');
     try{await loadHousehold(id)}catch{setStatus('Impossible de charger ce foyer.','error')}
   };
   window.saveHouseholdManager=async function(){
+    if(activeHouseholdId)localStorage.setItem('panier-active-household',activeHouseholdId);
     if(dirty&&!conflict)await pushState();
     document.getElementById('householdManagerDialog')?.close();
   };
