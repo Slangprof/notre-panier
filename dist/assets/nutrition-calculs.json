@@ -1,0 +1,1722 @@
+[
+  {
+    "index": 8,
+    "kind": "estimated",
+    "calories": 905,
+    "fat": 58.4,
+    "carbs": 42.7,
+    "protein": 52.7,
+    "note": "Hypothèses : 150 g de chair et peau comestibles par cuisse, équivalent USDA cuisse de canard rôtie (pas une analyse du confit); 30 g par échalote; toute la vinaigrette et les 15 ml de graisse de cuisson consommés. Mesclun représenté par laitue verte; graisse de canard modélisée comme gras pur. Calcul : somme des apports des ingrédients ÷ 2 portions. Calories arrondies à 5 kcal; macronutriments à 0,1 g. Les marques et rendements réels peuvent changer le résultat.",
+    "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+    "calculatedOn": "2026-10-25",
+    "base": 2,
+    "details": [
+      {
+        "ingredient": "Canard cuit, 2 cuisses désossées",
+        "grams": 300,
+        "unit": "g",
+        "reference": "Duck, young duckling, domesticated, White Pekin, leg, meat and skin, bone in, cooked, roasted",
+        "fdcId": "171112",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171112/nutrients",
+        "per100g": {
+          "protein": 26.75,
+          "fat": 11.4,
+          "carbs": 0.0,
+          "calories": 217.0
+        },
+        "contribution": {
+          "calories": 651.0,
+          "fat": 34.2,
+          "carbs": 0.0,
+          "protein": 80.25
+        }
+      },
+      {
+        "ingredient": "Pommes de terre",
+        "grams": 400,
+        "unit": "g",
+        "reference": "Potatoes, flesh and skin, raw",
+        "fdcId": "170026",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+        "per100g": {
+          "fat": 0.09,
+          "calories": 77.0,
+          "protein": 2.05,
+          "carbs": 17.49
+        },
+        "contribution": {
+          "calories": 308.0,
+          "fat": 0.36,
+          "carbs": 69.96,
+          "protein": 8.2
+        }
+      },
+      {
+        "ingredient": "Graisse de canard",
+        "grams": 13.6,
+        "unit": "g",
+        "reference": "Graisse de canard",
+        "fdcId": null,
+        "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+        "per100g": {
+          "calories": 900,
+          "fat": 100,
+          "carbs": 0,
+          "protein": 0
+        },
+        "contribution": {
+          "calories": 122.4,
+          "fat": 13.6,
+          "carbs": 0.0,
+          "protein": 0.0
+        }
+      },
+      {
+        "ingredient": "Noix de pin",
+        "grams": 30,
+        "unit": "g",
+        "reference": "Nuts, pine nuts, dried",
+        "fdcId": "170591",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170591/nutrients",
+        "per100g": {
+          "fat": 68.37,
+          "protein": 13.69,
+          "carbs": 13.08,
+          "calories": 673.0
+        },
+        "contribution": {
+          "calories": 201.9,
+          "fat": 20.511,
+          "carbs": 3.924,
+          "protein": 4.107
+        }
+      },
+      {
+        "ingredient": "Mesclun",
+        "grams": 100,
+        "unit": "g",
+        "reference": "Lettuce, green leaf, raw",
+        "fdcId": "169249",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169249/nutrients",
+        "per100g": {
+          "carbs": 2.87,
+          "calories": 15.0,
+          "protein": 1.36,
+          "fat": 0.15
+        },
+        "contribution": {
+          "calories": 15.0,
+          "fat": 0.15,
+          "carbs": 2.87,
+          "protein": 1.36
+        }
+      },
+      {
+        "ingredient": "Parmesan",
+        "grams": 30,
+        "unit": "g",
+        "reference": "Cheese, parmesan, hard",
+        "fdcId": "170848",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+        "per100g": {
+          "fat": 25.0,
+          "protein": 35.75,
+          "carbs": 3.22,
+          "calories": 392.0
+        },
+        "contribution": {
+          "calories": 117.6,
+          "fat": 7.5,
+          "carbs": 0.966,
+          "protein": 10.725
+        }
+      },
+      {
+        "ingredient": "Échalote",
+        "grams": 30,
+        "unit": "g",
+        "reference": "Shallots, raw",
+        "fdcId": "170499",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170499/nutrients",
+        "per100g": {
+          "carbs": 16.8,
+          "calories": 72.0,
+          "fat": 0.1,
+          "protein": 2.5
+        },
+        "contribution": {
+          "calories": 21.6,
+          "fat": 0.03,
+          "carbs": 5.04,
+          "protein": 0.75
+        }
+      },
+      {
+        "ingredient": "Huile d’olive 45 ml",
+        "grams": 40.5,
+        "unit": "g",
+        "reference": "Oil, olive, salad or cooking",
+        "fdcId": "171413",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+        "per100g": {
+          "fat": 100.0,
+          "carbs": 0.0,
+          "calories": 884.0,
+          "protein": 0.0
+        },
+        "contribution": {
+          "calories": 358.02,
+          "fat": 40.5,
+          "carbs": 0.0,
+          "protein": 0.0
+        }
+      },
+      {
+        "ingredient": "Balsamique 15 ml",
+        "grams": 16,
+        "unit": "g",
+        "reference": "Vinegar, balsamic",
+        "fdcId": "172241",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/172241/nutrients",
+        "per100g": {
+          "protein": 0.49,
+          "fat": 0.0,
+          "carbs": 17.03,
+          "calories": 88.0
+        },
+        "contribution": {
+          "calories": 14.08,
+          "fat": 0.0,
+          "carbs": 2.725,
+          "protein": 0.078
+        }
+      }
+    ],
+    "totals": {
+      "calories": 1809.6,
+      "fat": 116.851,
+      "carbs": 85.485,
+      "protein": 105.47
+    }
+  },
+  {
+    "index": 9,
+    "kind": "estimated",
+    "calories": 400,
+    "fat": 18.1,
+    "carbs": 14.7,
+    "protein": 47.2,
+    "note": "Hypothèses : surlonge maigre crue; 150 g par poivron, 150 g d’oignon; 50 % de la marinade consommée (le reste est jeté). La rétention réelle de marinade est inconnue. Ail : 3 g par gousse. Calcul : somme des apports des ingrédients ÷ 3 portions. Calories arrondies à 5 kcal; macronutriments à 0,1 g. Les marques et rendements réels peuvent changer le résultat.",
+    "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+    "calculatedOn": "2026-10-25",
+    "base": 3,
+    "details": [
+      {
+        "ingredient": "Bœuf surlonge",
+        "grams": 600,
+        "unit": "g",
+        "reference": "Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8\" fat, all grades, raw",
+        "fdcId": "172173",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/172173/nutrients",
+        "per100g": {
+          "carbs": 0.0,
+          "calories": 134.0,
+          "fat": 5.36,
+          "protein": 21.38
+        },
+        "contribution": {
+          "calories": 804.0,
+          "fat": 32.16,
+          "carbs": 0.0,
+          "protein": 128.28
+        }
+      },
+      {
+        "ingredient": "Poivron rouge",
+        "grams": 150,
+        "unit": "g",
+        "reference": "Peppers, sweet, red, raw",
+        "fdcId": "170108",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170108/nutrients",
+        "per100g": {
+          "calories": 26.0,
+          "carbs": 6.03,
+          "protein": 0.99,
+          "fat": 0.3
+        },
+        "contribution": {
+          "calories": 39.0,
+          "fat": 0.45,
+          "carbs": 9.045,
+          "protein": 1.485
+        }
+      },
+      {
+        "ingredient": "Poivron jaune",
+        "grams": 150,
+        "unit": "g",
+        "reference": "Peppers, sweet, yellow, raw",
+        "fdcId": "169383",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169383/nutrients",
+        "per100g": {
+          "carbs": 6.32,
+          "calories": 27.0,
+          "protein": 1.0,
+          "fat": 0.21
+        },
+        "contribution": {
+          "calories": 40.5,
+          "fat": 0.315,
+          "carbs": 9.48,
+          "protein": 1.5
+        }
+      },
+      {
+        "ingredient": "Oignon",
+        "grams": 150,
+        "unit": "g",
+        "reference": "Onions, raw",
+        "fdcId": "170000",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+        "per100g": {
+          "fat": 0.1,
+          "carbs": 9.34,
+          "calories": 40.0,
+          "protein": 1.1
+        },
+        "contribution": {
+          "calories": 60.0,
+          "fat": 0.15,
+          "carbs": 14.01,
+          "protein": 1.65
+        }
+      },
+      {
+        "ingredient": "Champignons",
+        "grams": 225,
+        "unit": "g",
+        "reference": "Mushrooms, white, raw",
+        "fdcId": "169251",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169251/nutrients",
+        "per100g": {
+          "fat": 0.34,
+          "protein": 3.09,
+          "carbs": 3.26,
+          "calories": 22.0
+        },
+        "contribution": {
+          "calories": 49.5,
+          "fat": 0.765,
+          "carbs": 7.335,
+          "protein": 6.952
+        }
+      },
+      {
+        "ingredient": "Huile retenue : moitié",
+        "grams": 20.25,
+        "unit": "g",
+        "reference": "Oil, olive, salad or cooking",
+        "fdcId": "171413",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+        "per100g": {
+          "fat": 100.0,
+          "carbs": 0.0,
+          "calories": 884.0,
+          "protein": 0.0
+        },
+        "contribution": {
+          "calories": 179.01,
+          "fat": 20.25,
+          "carbs": 0.0,
+          "protein": 0.0
+        }
+      },
+      {
+        "ingredient": "Sauce soya retenue : moitié",
+        "grams": 16,
+        "unit": "g",
+        "reference": "Soy sauce made from soy and wheat (shoyu)",
+        "fdcId": "174277",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "per100g": {
+          "fat": 0.57,
+          "carbs": 4.93,
+          "protein": 8.14,
+          "calories": 53.0
+        },
+        "contribution": {
+          "calories": 8.48,
+          "fat": 0.091,
+          "carbs": 0.789,
+          "protein": 1.302
+        }
+      },
+      {
+        "ingredient": "Balsamique retenu : moitié",
+        "grams": 8,
+        "unit": "g",
+        "reference": "Vinegar, balsamic",
+        "fdcId": "172241",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/172241/nutrients",
+        "per100g": {
+          "protein": 0.49,
+          "fat": 0.0,
+          "carbs": 17.03,
+          "calories": 88.0
+        },
+        "contribution": {
+          "calories": 7.04,
+          "fat": 0.0,
+          "carbs": 1.362,
+          "protein": 0.039
+        }
+      },
+      {
+        "ingredient": "Ail retenu : moitié",
+        "grams": 3,
+        "unit": "g",
+        "reference": "Garlic, raw",
+        "fdcId": "169230",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "per100g": {
+          "carbs": 33.06,
+          "calories": 149.0,
+          "protein": 6.36,
+          "fat": 0.5
+        },
+        "contribution": {
+          "calories": 4.47,
+          "fat": 0.015,
+          "carbs": 0.992,
+          "protein": 0.191
+        }
+      },
+      {
+        "ingredient": "Paprika retenu : moitié",
+        "grams": 1.15,
+        "unit": "g",
+        "reference": "Spices, paprika",
+        "fdcId": "171329",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171329/nutrients",
+        "per100g": {
+          "protein": 14.14,
+          "fat": 12.89,
+          "carbs": 53.99,
+          "calories": 282.0
+        },
+        "contribution": {
+          "calories": 3.243,
+          "fat": 0.148,
+          "carbs": 0.621,
+          "protein": 0.163
+        }
+      },
+      {
+        "ingredient": "Origan retenu : moitié",
+        "grams": 0.5,
+        "unit": "g",
+        "reference": "Spices, oregano, dried",
+        "fdcId": "171328",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171328/nutrients",
+        "per100g": {
+          "fat": 4.28,
+          "carbs": 68.92,
+          "calories": 265.0,
+          "protein": 9.0
+        },
+        "contribution": {
+          "calories": 1.325,
+          "fat": 0.021,
+          "carbs": 0.345,
+          "protein": 0.045
+        }
+      }
+    ],
+    "totals": {
+      "calories": 1196.568,
+      "fat": 54.364999999999995,
+      "carbs": 43.979,
+      "protein": 141.607
+    }
+  },
+  {
+    "index": 10,
+    "kind": "estimated",
+    "calories": 690,
+    "fat": 32.5,
+    "carbs": 41.7,
+    "protein": 55.7,
+    "note": "Hypothèses : 165 g par poitrine (milieu de votre intervalle); 400 g pour les 2 gros oignons. Toute la farine, les 2 œufs, le panko et les huiles prévus sont comptés : les restes de panure non consommés rendent cette estimation plutôt haute. Panko Kikkoman utilisé comme référence. Calcul : somme des apports des ingrédients ÷ 4 portions. Calories arrondies à 5 kcal; macronutriments à 0,1 g. Les marques et rendements réels peuvent changer le résultat.",
+    "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+    "calculatedOn": "2026-10-25",
+    "base": 4,
+    "details": [
+      {
+        "ingredient": "Poulet cru",
+        "grams": 660,
+        "unit": "g",
+        "reference": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "fdcId": "171077",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "per100g": {
+          "fat": 2.62,
+          "calories": 120.0,
+          "protein": 22.5,
+          "carbs": 0.0
+        },
+        "contribution": {
+          "calories": 792.0,
+          "fat": 17.292,
+          "carbs": 0.0,
+          "protein": 148.5
+        }
+      },
+      {
+        "ingredient": "Brie",
+        "grams": 180,
+        "unit": "g",
+        "reference": "Cheese, brie",
+        "fdcId": "172177",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/172177/nutrients",
+        "per100g": {
+          "calories": 334.0,
+          "protein": 20.75,
+          "fat": 27.68,
+          "carbs": 0.45
+        },
+        "contribution": {
+          "calories": 601.2,
+          "fat": 49.824,
+          "carbs": 0.81,
+          "protein": 37.35
+        }
+      },
+      {
+        "ingredient": "Oignons",
+        "grams": 400,
+        "unit": "g",
+        "reference": "Onions, raw",
+        "fdcId": "170000",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+        "per100g": {
+          "fat": 0.1,
+          "carbs": 9.34,
+          "calories": 40.0,
+          "protein": 1.1
+        },
+        "contribution": {
+          "calories": 160.0,
+          "fat": 0.4,
+          "carbs": 37.36,
+          "protein": 4.4
+        }
+      },
+      {
+        "ingredient": "Huile oignons",
+        "grams": 13.5,
+        "unit": "g",
+        "reference": "Oil, olive, salad or cooking",
+        "fdcId": "171413",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+        "per100g": {
+          "fat": 100.0,
+          "carbs": 0.0,
+          "calories": 884.0,
+          "protein": 0.0
+        },
+        "contribution": {
+          "calories": 119.34,
+          "fat": 13.5,
+          "carbs": 0.0,
+          "protein": 0.0
+        }
+      },
+      {
+        "ingredient": "Beurre",
+        "grams": 14.2,
+        "unit": "g",
+        "reference": "Butter, salted",
+        "fdcId": "173410",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/173410/nutrients",
+        "per100g": {
+          "calories": 717.0,
+          "fat": 81.11,
+          "carbs": 0.06,
+          "protein": 0.85
+        },
+        "contribution": {
+          "calories": 101.814,
+          "fat": 11.518,
+          "carbs": 0.009,
+          "protein": 0.121
+        }
+      },
+      {
+        "ingredient": "Balsamique",
+        "grams": 5.3,
+        "unit": "g",
+        "reference": "Vinegar, balsamic",
+        "fdcId": "172241",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/172241/nutrients",
+        "per100g": {
+          "protein": 0.49,
+          "fat": 0.0,
+          "carbs": 17.03,
+          "calories": 88.0
+        },
+        "contribution": {
+          "calories": 4.664,
+          "fat": 0.0,
+          "carbs": 0.903,
+          "protein": 0.026
+        }
+      },
+      {
+        "ingredient": "Panko",
+        "grams": 100,
+        "unit": "g",
+        "reference": "Panko",
+        "fdcId": null,
+        "sourceUrl": "https://kikkomanusa.com/products/panko/",
+        "per100g": {
+          "calories": 366.66666666666663,
+          "fat": 0,
+          "carbs": 80.0,
+          "protein": 13.333333333333334
+        },
+        "contribution": {
+          "calories": 366.667,
+          "fat": 0.0,
+          "carbs": 80.0,
+          "protein": 13.333
+        }
+      },
+      {
+        "ingredient": "Farine",
+        "grams": 60,
+        "unit": "g",
+        "reference": "Wheat flour, white, all-purpose, enriched, bleached",
+        "fdcId": "168894",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/168894/nutrients",
+        "per100g": {
+          "protein": 10.33,
+          "fat": 0.98,
+          "carbs": 76.31,
+          "calories": 364.0
+        },
+        "contribution": {
+          "calories": 218.4,
+          "fat": 0.588,
+          "carbs": 45.786,
+          "protein": 6.198
+        }
+      },
+      {
+        "ingredient": "Œufs sans coquille",
+        "grams": 100,
+        "unit": "g",
+        "reference": "Egg, whole, raw, fresh",
+        "fdcId": "171287",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+        "per100g": {
+          "calories": 143.0,
+          "protein": 12.56,
+          "fat": 9.51,
+          "carbs": 0.72
+        },
+        "contribution": {
+          "calories": 143.0,
+          "fat": 9.51,
+          "carbs": 0.72,
+          "protein": 12.56
+        }
+      },
+      {
+        "ingredient": "Paprika",
+        "grams": 2.3,
+        "unit": "g",
+        "reference": "Spices, paprika",
+        "fdcId": "171329",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171329/nutrients",
+        "per100g": {
+          "protein": 14.14,
+          "fat": 12.89,
+          "carbs": 53.99,
+          "calories": 282.0
+        },
+        "contribution": {
+          "calories": 6.486,
+          "fat": 0.296,
+          "carbs": 1.242,
+          "protein": 0.325
+        }
+      },
+      {
+        "ingredient": "Huile panure",
+        "grams": 27,
+        "unit": "g",
+        "reference": "Oil, olive, salad or cooking",
+        "fdcId": "171413",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+        "per100g": {
+          "fat": 100.0,
+          "carbs": 0.0,
+          "calories": 884.0,
+          "protein": 0.0
+        },
+        "contribution": {
+          "calories": 238.68,
+          "fat": 27.0,
+          "carbs": 0.0,
+          "protein": 0.0
+        }
+      }
+    ],
+    "totals": {
+      "calories": 2752.251,
+      "fat": 129.928,
+      "carbs": 166.83,
+      "protein": 222.81300000000002
+    }
+  },
+  {
+    "index": 11,
+    "kind": "estimated",
+    "calories": 605,
+    "fat": 40.1,
+    "carbs": 23.8,
+    "protein": 37.2,
+    "note": "Hypothèses pour 4 : saumon Atlantique d’élevage cru; Kewpie 4 c. à soupe (60 g); sriracha 10 g; 60 g d’échalotes et 2 g de coriandre. Pour quantifier les accompagnements « au goût » : 120 g de nachos et 40 g de parmesan au total, soit 30 g et 10 g par portion. Ces quantités servent au calcul, sans changer votre recette au goût. Calcul : somme des apports des ingrédients ÷ 4 portions. Calories arrondies à 5 kcal; macronutriments à 0,1 g. Les marques et rendements réels peuvent changer le résultat.",
+    "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+    "calculatedOn": "2026-10-25",
+    "base": 4,
+    "details": [
+      {
+        "ingredient": "Saumon",
+        "grams": 600,
+        "unit": "g",
+        "reference": "Fish, salmon, Atlantic, farmed, raw",
+        "fdcId": "175167",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/175167/nutrients",
+        "per100g": {
+          "calories": 208.0,
+          "fat": 13.42,
+          "protein": 20.42,
+          "carbs": 0.0
+        },
+        "contribution": {
+          "calories": 1248.0,
+          "fat": 80.52,
+          "carbs": 0.0,
+          "protein": 122.52
+        }
+      },
+      {
+        "ingredient": "Échalotes",
+        "grams": 60,
+        "unit": "g",
+        "reference": "Shallots, raw",
+        "fdcId": "170499",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170499/nutrients",
+        "per100g": {
+          "carbs": 16.8,
+          "calories": 72.0,
+          "fat": 0.1,
+          "protein": 2.5
+        },
+        "contribution": {
+          "calories": 43.2,
+          "fat": 0.06,
+          "carbs": 10.08,
+          "protein": 1.5
+        }
+      },
+      {
+        "ingredient": "Kewpie",
+        "grams": 60,
+        "unit": "g",
+        "reference": "Kewpie",
+        "fdcId": null,
+        "sourceUrl": "https://lp.kewpie.co.jp/products/detail/4901577042072/",
+        "per100g": {
+          "calories": 666.6666666666667,
+          "fat": 74.66666666666666,
+          "carbs": 0.6666666666666667,
+          "protein": 2.666666666666667
+        },
+        "contribution": {
+          "calories": 400.0,
+          "fat": 44.8,
+          "carbs": 0.4,
+          "protein": 1.6
+        }
+      },
+      {
+        "ingredient": "Sriracha",
+        "grams": 10,
+        "unit": "g",
+        "reference": "Sauce, hot chile, sriracha",
+        "fdcId": "171186",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171186/nutrients",
+        "per100g": {
+          "protein": 1.93,
+          "fat": 0.93,
+          "carbs": 19.16,
+          "calories": 93.0
+        },
+        "contribution": {
+          "calories": 9.3,
+          "fat": 0.093,
+          "carbs": 1.916,
+          "protein": 0.193
+        }
+      },
+      {
+        "ingredient": "Coriandre",
+        "grams": 2,
+        "unit": "g",
+        "reference": "Coriander (cilantro) leaves, raw",
+        "fdcId": "169997",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+        "per100g": {
+          "protein": 2.13,
+          "carbs": 3.67,
+          "calories": 23.0,
+          "fat": 0.52
+        },
+        "contribution": {
+          "calories": 0.46,
+          "fat": 0.01,
+          "carbs": 0.073,
+          "protein": 0.043
+        }
+      },
+      {
+        "ingredient": "Nachos nature",
+        "grams": 120,
+        "unit": "g",
+        "reference": "Snacks, tortilla chips, plain, white corn, salted",
+        "fdcId": "167558",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/167558/nutrients",
+        "per100g": {
+          "fat": 20.68,
+          "carbs": 67.78,
+          "calories": 472.0,
+          "protein": 7.1
+        },
+        "contribution": {
+          "calories": 566.4,
+          "fat": 24.816,
+          "carbs": 81.336,
+          "protein": 8.52
+        }
+      },
+      {
+        "ingredient": "Parmesan",
+        "grams": 40,
+        "unit": "g",
+        "reference": "Cheese, parmesan, hard",
+        "fdcId": "170848",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+        "per100g": {
+          "fat": 25.0,
+          "protein": 35.75,
+          "carbs": 3.22,
+          "calories": 392.0
+        },
+        "contribution": {
+          "calories": 156.8,
+          "fat": 10.0,
+          "carbs": 1.288,
+          "protein": 14.3
+        }
+      }
+    ],
+    "totals": {
+      "calories": 2424.16,
+      "fat": 160.29899999999998,
+      "carbs": 95.093,
+      "protein": 148.676
+    }
+  },
+  {
+    "index": 12,
+    "kind": "estimated",
+    "calories": 525,
+    "fat": 23.6,
+    "carbs": 38.0,
+    "protein": 37.7,
+    "note": "Hypothèses : 165 g de saumon cru par pavé; 500 ml de riz Minute sec = 4 mesures de 125 ml de 46 g selon le fabricant (184 g au total); 5 ml d’huile entièrement consommés. Riz inclus dans les valeurs. Calcul : somme des apports des ingrédients ÷ 4 portions. Calories arrondies à 5 kcal; macronutriments à 0,1 g. Les marques et rendements réels peuvent changer le résultat.",
+    "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+    "calculatedOn": "2026-10-25",
+    "base": 4,
+    "details": [
+      {
+        "ingredient": "Saumon",
+        "grams": 660,
+        "unit": "g",
+        "reference": "Fish, salmon, Atlantic, farmed, raw",
+        "fdcId": "175167",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/175167/nutrients",
+        "per100g": {
+          "calories": 208.0,
+          "fat": 13.42,
+          "protein": 20.42,
+          "carbs": 0.0
+        },
+        "contribution": {
+          "calories": 1372.8,
+          "fat": 88.572,
+          "carbs": 0.0,
+          "protein": 134.772
+        }
+      },
+      {
+        "ingredient": "Riz Minute sec",
+        "grams": 184,
+        "unit": "g",
+        "reference": "Riz Minute sec",
+        "fdcId": null,
+        "sourceUrl": "https://www.minuterice.ca/fr/produits/riz-blanc-instantane/",
+        "per100g": {
+          "calories": 369.5652173913044,
+          "fat": 0.6521739130434783,
+          "carbs": 82.6086956521739,
+          "protein": 8.695652173913043
+        },
+        "contribution": {
+          "calories": 680.0,
+          "fat": 1.2,
+          "carbs": 152.0,
+          "protein": 16.0
+        }
+      },
+      {
+        "ingredient": "Huile",
+        "grams": 4.5,
+        "unit": "g",
+        "reference": "Oil, olive, salad or cooking",
+        "fdcId": "171413",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+        "per100g": {
+          "fat": 100.0,
+          "carbs": 0.0,
+          "calories": 884.0,
+          "protein": 0.0
+        },
+        "contribution": {
+          "calories": 39.78,
+          "fat": 4.5,
+          "carbs": 0.0,
+          "protein": 0.0
+        }
+      }
+    ],
+    "totals": {
+      "calories": 2092.58,
+      "fat": 94.272,
+      "carbs": 152.0,
+      "protein": 150.772
+    }
+  },
+  {
+    "index": 13,
+    "kind": "estimated",
+    "calories": 730,
+    "fat": 23.7,
+    "carbs": 77.8,
+    "protein": 49.0,
+    "note": "Hypothèses : pâtes et poulet pesés crus, tomates séchées pesées égouttées; toute la sauce consommée. Crème à cuisson 15 % Lactantia utilisée comme référence; 3 g par gousse d’ail. Calcul : somme des apports des ingrédients ÷ 4 portions. Calories arrondies à 5 kcal; macronutriments à 0,1 g. Les marques et rendements réels peuvent changer le résultat.",
+    "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+    "calculatedOn": "2026-10-25",
+    "base": 4,
+    "details": [
+      {
+        "ingredient": "Pennes sèches",
+        "grams": 350,
+        "unit": "g",
+        "reference": "Pasta, dry, enriched",
+        "fdcId": "169736",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
+        "per100g": {
+          "carbs": 74.67,
+          "calories": 371.0,
+          "fat": 1.51,
+          "protein": 13.04
+        },
+        "contribution": {
+          "calories": 1298.5,
+          "fat": 5.285,
+          "carbs": 261.345,
+          "protein": 45.64
+        }
+      },
+      {
+        "ingredient": "Poulet cru",
+        "grams": 500,
+        "unit": "g",
+        "reference": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "fdcId": "171077",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "per100g": {
+          "fat": 2.62,
+          "calories": 120.0,
+          "protein": 22.5,
+          "carbs": 0.0
+        },
+        "contribution": {
+          "calories": 600.0,
+          "fat": 13.1,
+          "carbs": 0.0,
+          "protein": 112.5
+        }
+      },
+      {
+        "ingredient": "Tomates séchées dans huile égouttées",
+        "grams": 100,
+        "unit": "g",
+        "reference": "Tomatoes, sun-dried, packed in oil, drained",
+        "fdcId": "169384",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169384/nutrients",
+        "per100g": {
+          "fat": 14.08,
+          "carbs": 23.33,
+          "calories": 213.0,
+          "protein": 5.06
+        },
+        "contribution": {
+          "calories": 213.0,
+          "fat": 14.08,
+          "carbs": 23.33,
+          "protein": 5.06
+        }
+      },
+      {
+        "ingredient": "Épinards",
+        "grams": 150,
+        "unit": "g",
+        "reference": "Spinach, raw",
+        "fdcId": "168462",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+        "per100g": {
+          "protein": 2.86,
+          "fat": 0.39,
+          "carbs": 3.63,
+          "calories": 23.0
+        },
+        "contribution": {
+          "calories": 34.5,
+          "fat": 0.585,
+          "carbs": 5.445,
+          "protein": 4.29
+        }
+      },
+      {
+        "ingredient": "Crème 15 %, 250 ml",
+        "grams": 250,
+        "unit": "ml",
+        "reference": "Crème 15 %, 250 ml",
+        "fdcId": null,
+        "sourceUrl": "https://www.lactantia.ca/fr/food_product/creme-a-cuisson-lactantia/",
+        "per100g": {
+          "calories": 166.66666666666669,
+          "fat": 13.333333333333334,
+          "carbs": 6.666666666666667,
+          "protein": 2.666666666666667
+        },
+        "contribution": {
+          "calories": 416.667,
+          "fat": 33.333,
+          "carbs": 16.667,
+          "protein": 6.667
+        }
+      },
+      {
+        "ingredient": "Parmesan",
+        "grams": 60,
+        "unit": "g",
+        "reference": "Cheese, parmesan, hard",
+        "fdcId": "170848",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+        "per100g": {
+          "fat": 25.0,
+          "protein": 35.75,
+          "carbs": 3.22,
+          "calories": 392.0
+        },
+        "contribution": {
+          "calories": 235.2,
+          "fat": 15.0,
+          "carbs": 1.932,
+          "protein": 21.45
+        }
+      },
+      {
+        "ingredient": "Ail",
+        "grams": 6,
+        "unit": "g",
+        "reference": "Garlic, raw",
+        "fdcId": "169230",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "per100g": {
+          "carbs": 33.06,
+          "calories": 149.0,
+          "protein": 6.36,
+          "fat": 0.5
+        },
+        "contribution": {
+          "calories": 8.94,
+          "fat": 0.03,
+          "carbs": 1.984,
+          "protein": 0.382
+        }
+      },
+      {
+        "ingredient": "Huile",
+        "grams": 13.5,
+        "unit": "g",
+        "reference": "Oil, olive, salad or cooking",
+        "fdcId": "171413",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+        "per100g": {
+          "fat": 100.0,
+          "carbs": 0.0,
+          "calories": 884.0,
+          "protein": 0.0
+        },
+        "contribution": {
+          "calories": 119.34,
+          "fat": 13.5,
+          "carbs": 0.0,
+          "protein": 0.0
+        }
+      },
+      {
+        "ingredient": "Origan",
+        "grams": 1,
+        "unit": "g",
+        "reference": "Spices, oregano, dried",
+        "fdcId": "171328",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171328/nutrients",
+        "per100g": {
+          "fat": 4.28,
+          "carbs": 68.92,
+          "calories": 265.0,
+          "protein": 9.0
+        },
+        "contribution": {
+          "calories": 2.65,
+          "fat": 0.043,
+          "carbs": 0.689,
+          "protein": 0.09
+        }
+      }
+    ],
+    "totals": {
+      "calories": 2928.797,
+      "fat": 94.956,
+      "carbs": 311.39200000000005,
+      "protein": 196.079
+    }
+  },
+  {
+    "index": 14,
+    "kind": "estimated",
+    "calories": 600,
+    "fat": 12.4,
+    "carbs": 72.6,
+    "protein": 46.8,
+    "note": "Estimation très approximative : le bouillon maison ne peut pas être déduit du poids des os. Il est représenté par 2 litres de bouillon de bœuf USDA prêt à servir, en plus des viandes et nouilles pesées crues. Aromates et épices filtrés exclus; garnitures comptées avec 120 g d’oignon, 45 g d’oignons verts, 10 g de coriandre, 10 g de basilic et 60 g de jus de lime pour 4. Hoisin et sriracha facultatives exclues. Le gras extrait des os peut augmenter fortement les calories. Calcul : somme des apports des ingrédients ÷ 4 portions. Calories arrondies à 5 kcal; macronutriments à 0,1 g. Les marques et rendements réels peuvent changer le résultat.",
+    "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+    "calculatedOn": "2026-10-25",
+    "base": 4,
+    "details": [
+      {
+        "ingredient": "Bouillon de bœuf : équivalent, pas analyse maison",
+        "grams": 2000,
+        "unit": "g",
+        "reference": "Soup, beef broth or bouillon canned, ready-to-serve",
+        "fdcId": "171538",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171538/nutrients",
+        "per100g": {
+          "fat": 0.22,
+          "carbs": 0.04,
+          "calories": 7.0,
+          "protein": 1.14
+        },
+        "contribution": {
+          "calories": 140.0,
+          "fat": 4.4,
+          "carbs": 0.8,
+          "protein": 22.8
+        }
+      },
+      {
+        "ingredient": "Poitrine de bœuf crue maigre",
+        "grams": 400,
+        "unit": "g",
+        "reference": "Beef, brisket, whole, separable lean only, all grades, raw",
+        "fdcId": "168607",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/168607/nutrients",
+        "per100g": {
+          "protein": 20.72,
+          "fat": 7.37,
+          "carbs": 0.6,
+          "calories": 157.0
+        },
+        "contribution": {
+          "calories": 628.0,
+          "fat": 29.48,
+          "carbs": 2.4,
+          "protein": 82.88
+        }
+      },
+      {
+        "ingredient": "Bœuf fin cru maigre",
+        "grams": 250,
+        "unit": "g",
+        "reference": "Beef, loin, top sirloin cap steak, boneless, separable lean only, trimmed to 1/8\" fat, all grades, raw",
+        "fdcId": "172173",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/172173/nutrients",
+        "per100g": {
+          "carbs": 0.0,
+          "calories": 134.0,
+          "fat": 5.36,
+          "protein": 21.38
+        },
+        "contribution": {
+          "calories": 335.0,
+          "fat": 13.4,
+          "carbs": 0.0,
+          "protein": 53.45
+        }
+      },
+      {
+        "ingredient": "Nouilles de riz sèches",
+        "grams": 300,
+        "unit": "g",
+        "reference": "Rice noodles, dry",
+        "fdcId": "169742",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169742/nutrients",
+        "per100g": {
+          "fat": 0.56,
+          "calories": 364.0,
+          "protein": 5.95,
+          "carbs": 80.18
+        },
+        "contribution": {
+          "calories": 1092.0,
+          "fat": 1.68,
+          "carbs": 240.54,
+          "protein": 17.85
+        }
+      },
+      {
+        "ingredient": "Sauce poisson",
+        "grams": 48,
+        "unit": "g",
+        "reference": "Sauce, fish, ready-to-serve",
+        "fdcId": "174531",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/174531/nutrients",
+        "per100g": {
+          "fat": 0.01,
+          "carbs": 3.64,
+          "calories": 35.0,
+          "protein": 5.06
+        },
+        "contribution": {
+          "calories": 16.8,
+          "fat": 0.005,
+          "carbs": 1.747,
+          "protein": 2.429
+        }
+      },
+      {
+        "ingredient": "Sucre",
+        "grams": 15,
+        "unit": "g",
+        "reference": "Sugars, granulated",
+        "fdcId": "169655",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "per100g": {
+          "protein": 0.0,
+          "fat": 0.0,
+          "calories": 387.0,
+          "carbs": 99.98
+        },
+        "contribution": {
+          "calories": 58.05,
+          "fat": 0.0,
+          "carbs": 14.997,
+          "protein": 0.0
+        }
+      },
+      {
+        "ingredient": "Oignon garniture",
+        "grams": 120,
+        "unit": "g",
+        "reference": "Onions, raw",
+        "fdcId": "170000",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+        "per100g": {
+          "fat": 0.1,
+          "carbs": 9.34,
+          "calories": 40.0,
+          "protein": 1.1
+        },
+        "contribution": {
+          "calories": 48.0,
+          "fat": 0.12,
+          "carbs": 11.208,
+          "protein": 1.32
+        }
+      },
+      {
+        "ingredient": "Oignons verts",
+        "grams": 45,
+        "unit": "g",
+        "reference": "Onions, spring or scallions (includes tops and bulb), raw",
+        "fdcId": "170005",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "per100g": {
+          "calories": 32.0,
+          "fat": 0.19,
+          "protein": 1.83,
+          "carbs": 7.34
+        },
+        "contribution": {
+          "calories": 14.4,
+          "fat": 0.086,
+          "carbs": 3.303,
+          "protein": 0.824
+        }
+      },
+      {
+        "ingredient": "Coriandre",
+        "grams": 10,
+        "unit": "g",
+        "reference": "Coriander (cilantro) leaves, raw",
+        "fdcId": "169997",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+        "per100g": {
+          "protein": 2.13,
+          "carbs": 3.67,
+          "calories": 23.0,
+          "fat": 0.52
+        },
+        "contribution": {
+          "calories": 2.3,
+          "fat": 0.052,
+          "carbs": 0.367,
+          "protein": 0.213
+        }
+      },
+      {
+        "ingredient": "Basilic",
+        "grams": 10,
+        "unit": "g",
+        "reference": "Basil, fresh",
+        "fdcId": "172232",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/172232/nutrients",
+        "per100g": {
+          "fat": 0.64,
+          "carbs": 2.65,
+          "calories": 23.0,
+          "protein": 3.15
+        },
+        "contribution": {
+          "calories": 2.3,
+          "fat": 0.064,
+          "carbs": 0.265,
+          "protein": 0.315
+        }
+      },
+      {
+        "ingredient": "Germes mungo",
+        "grams": 150,
+        "unit": "g",
+        "reference": "Mung beans, mature seeds, sprouted, raw",
+        "fdcId": "169957",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169957/nutrients",
+        "per100g": {
+          "carbs": 5.94,
+          "calories": 30.0,
+          "protein": 3.04,
+          "fat": 0.18
+        },
+        "contribution": {
+          "calories": 45.0,
+          "fat": 0.27,
+          "carbs": 8.91,
+          "protein": 4.56
+        }
+      },
+      {
+        "ingredient": "Jus lime",
+        "grams": 60,
+        "unit": "g",
+        "reference": "Lime juice, raw",
+        "fdcId": "168156",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/168156/nutrients",
+        "per100g": {
+          "protein": 0.42,
+          "fat": 0.07,
+          "carbs": 8.42,
+          "calories": 25.0
+        },
+        "contribution": {
+          "calories": 15.0,
+          "fat": 0.042,
+          "carbs": 5.052,
+          "protein": 0.252
+        }
+      },
+      {
+        "ingredient": "Piment",
+        "grams": 10,
+        "unit": "g",
+        "reference": "Peppers, hot chili, red, raw",
+        "fdcId": "170106",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170106/nutrients",
+        "per100g": {
+          "fat": 0.44,
+          "carbs": 8.81,
+          "calories": 40.0,
+          "protein": 1.87
+        },
+        "contribution": {
+          "calories": 4.0,
+          "fat": 0.044,
+          "carbs": 0.881,
+          "protein": 0.187
+        }
+      }
+    ],
+    "totals": {
+      "calories": 2400.85,
+      "fat": 49.643,
+      "carbs": 290.46999999999997,
+      "protein": 187.08
+    }
+  },
+  {
+    "index": 7,
+    "kind": "estimated",
+    "calories": 305,
+    "fat": 19.7,
+    "carbs": 34.1,
+    "protein": 4.1,
+    "note": "Estimation maison, non publiée par Metro. Hypothèses : 1 400 g de chair comestible pour 2 courges poivrées, 300 g de carottes, 200 g d’oignon, 360 g de pommes, lait de coco en conserve non allégé; toute l’huile consommée. Pâte de cari rouge Thai Kitchen utilisée comme référence. Garnitures au goût (graines, huile et lait de coco ajoutés au service) exclues. Calcul : somme des apports des ingrédients ÷ 8 portions. Calories arrondies à 5 kcal; macronutriments à 0,1 g. Les marques et rendements réels peuvent changer le résultat.",
+    "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+    "calculatedOn": "2026-10-25",
+    "base": 8,
+    "details": [
+      {
+        "ingredient": "Huile potage et champignons 110 ml",
+        "grams": 99,
+        "unit": "g",
+        "reference": "Oil, olive, salad or cooking",
+        "fdcId": "171413",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+        "per100g": {
+          "fat": 100.0,
+          "carbs": 0.0,
+          "calories": 884.0,
+          "protein": 0.0
+        },
+        "contribution": {
+          "calories": 875.16,
+          "fat": 99.0,
+          "carbs": 0.0,
+          "protein": 0.0
+        }
+      },
+      {
+        "ingredient": "Pâte cari rouge",
+        "grams": 15,
+        "unit": "g",
+        "reference": "Pâte cari rouge",
+        "fdcId": null,
+        "sourceUrl": "https://www.clubhouseforchefs.ca/en-ca/products/thai-kitchen/thai-kitchen-red-curry-paste",
+        "per100g": {
+          "calories": 133.33333333333331,
+          "fat": 3.3333333333333335,
+          "carbs": 20.0,
+          "protein": 6.666666666666667
+        },
+        "contribution": {
+          "calories": 20.0,
+          "fat": 0.5,
+          "carbs": 3.0,
+          "protein": 1.0
+        }
+      },
+      {
+        "ingredient": "Gingembre",
+        "grams": 6,
+        "unit": "g",
+        "reference": "Ginger root, raw",
+        "fdcId": "169231",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+        "per100g": {
+          "fat": 0.75,
+          "protein": 1.82,
+          "carbs": 17.77,
+          "calories": 80.0
+        },
+        "contribution": {
+          "calories": 4.8,
+          "fat": 0.045,
+          "carbs": 1.066,
+          "protein": 0.109
+        }
+      },
+      {
+        "ingredient": "Curcuma",
+        "grams": 0.75,
+        "unit": "g",
+        "reference": "Spices, turmeric, ground",
+        "fdcId": "172231",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/172231/nutrients",
+        "per100g": {
+          "fat": 3.25,
+          "carbs": 67.14,
+          "calories": 312.0,
+          "protein": 9.68
+        },
+        "contribution": {
+          "calories": 2.34,
+          "fat": 0.024,
+          "carbs": 0.504,
+          "protein": 0.073
+        }
+      },
+      {
+        "ingredient": "Cumin",
+        "grams": 0.25,
+        "unit": "g",
+        "reference": "Spices, cumin seed",
+        "fdcId": "170923",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170923/nutrients",
+        "per100g": {
+          "protein": 17.81,
+          "fat": 22.27,
+          "carbs": 44.24,
+          "calories": 375.0
+        },
+        "contribution": {
+          "calories": 0.938,
+          "fat": 0.056,
+          "carbs": 0.111,
+          "protein": 0.045
+        }
+      },
+      {
+        "ingredient": "Coriandre graines",
+        "grams": 1,
+        "unit": "g",
+        "reference": "Spices, coriander seed",
+        "fdcId": "170922",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170922/nutrients",
+        "per100g": {
+          "fat": 17.77,
+          "carbs": 54.99,
+          "calories": 298.0,
+          "protein": 12.37
+        },
+        "contribution": {
+          "calories": 2.98,
+          "fat": 0.178,
+          "carbs": 0.55,
+          "protein": 0.124
+        }
+      },
+      {
+        "ingredient": "Chair courges",
+        "grams": 1400,
+        "unit": "g",
+        "reference": "Squash, winter, acorn, raw",
+        "fdcId": "168472",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/168472/nutrients",
+        "per100g": {
+          "carbs": 10.42,
+          "calories": 40.0,
+          "protein": 0.8,
+          "fat": 0.1
+        },
+        "contribution": {
+          "calories": 560.0,
+          "fat": 1.4,
+          "carbs": 145.88,
+          "protein": 11.2
+        }
+      },
+      {
+        "ingredient": "Carottes",
+        "grams": 300,
+        "unit": "g",
+        "reference": "Carrots, raw",
+        "fdcId": "170393",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170393/nutrients",
+        "per100g": {
+          "protein": 0.93,
+          "fat": 0.24,
+          "carbs": 9.58,
+          "calories": 41.0
+        },
+        "contribution": {
+          "calories": 123.0,
+          "fat": 0.72,
+          "carbs": 28.74,
+          "protein": 2.79
+        }
+      },
+      {
+        "ingredient": "Oignon rouge : équivalent oignon",
+        "grams": 200,
+        "unit": "g",
+        "reference": "Onions, raw",
+        "fdcId": "170000",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+        "per100g": {
+          "fat": 0.1,
+          "carbs": 9.34,
+          "calories": 40.0,
+          "protein": 1.1
+        },
+        "contribution": {
+          "calories": 80.0,
+          "fat": 0.2,
+          "carbs": 18.68,
+          "protein": 2.2
+        }
+      },
+      {
+        "ingredient": "Pommes",
+        "grams": 360,
+        "unit": "g",
+        "reference": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+        "fdcId": "171688",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171688/nutrients",
+        "per100g": {
+          "carbs": 13.81,
+          "calories": 52.0,
+          "fat": 0.17,
+          "protein": 0.26
+        },
+        "contribution": {
+          "calories": 187.2,
+          "fat": 0.612,
+          "carbs": 49.716,
+          "protein": 0.936
+        }
+      },
+      {
+        "ingredient": "Bouillon légumes",
+        "grams": 1000,
+        "unit": "g",
+        "reference": "Soup, vegetable broth, ready to serve",
+        "fdcId": "171583",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/171583/nutrients",
+        "per100g": {
+          "protein": 0.24,
+          "fat": 0.07,
+          "carbs": 0.93,
+          "calories": 5.0
+        },
+        "contribution": {
+          "calories": 50.0,
+          "fat": 0.7,
+          "carbs": 9.3,
+          "protein": 2.4
+        }
+      },
+      {
+        "ingredient": "Lait coco",
+        "grams": 250,
+        "unit": "g",
+        "reference": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+        "fdcId": "170173",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170173/nutrients",
+        "per100g": {
+          "fat": 21.33,
+          "carbs": 2.81,
+          "calories": 197.0,
+          "protein": 2.02
+        },
+        "contribution": {
+          "calories": 492.5,
+          "fat": 53.325,
+          "carbs": 7.025,
+          "protein": 5.05
+        }
+      },
+      {
+        "ingredient": "Champignons",
+        "grams": 220,
+        "unit": "g",
+        "reference": "Mushrooms, white, raw",
+        "fdcId": "169251",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169251/nutrients",
+        "per100g": {
+          "fat": 0.34,
+          "protein": 3.09,
+          "carbs": 3.26,
+          "calories": 22.0
+        },
+        "contribution": {
+          "calories": 48.4,
+          "fat": 0.748,
+          "carbs": 7.172,
+          "protein": 6.798
+        }
+      },
+      {
+        "ingredient": "Ail",
+        "grams": 3,
+        "unit": "g",
+        "reference": "Garlic, raw",
+        "fdcId": "169230",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "per100g": {
+          "carbs": 33.06,
+          "calories": 149.0,
+          "protein": 6.36,
+          "fat": 0.5
+        },
+        "contribution": {
+          "calories": 4.47,
+          "fat": 0.015,
+          "carbs": 0.992,
+          "protein": 0.191
+        }
+      },
+      {
+        "ingredient": "Curry champignons",
+        "grams": 0.5,
+        "unit": "g",
+        "reference": "Spices, curry powder",
+        "fdcId": "170924",
+        "sourceUrl": "https://fdc.nal.usda.gov/food-details/170924/nutrients",
+        "per100g": {
+          "calories": 325.0,
+          "protein": 14.29,
+          "fat": 14.01,
+          "carbs": 55.83
+        },
+        "contribution": {
+          "calories": 1.625,
+          "fat": 0.07,
+          "carbs": 0.279,
+          "protein": 0.071
+        }
+      }
+    ],
+    "totals": {
+      "calories": 2453.413,
+      "fat": 157.593,
+      "carbs": 273.015,
+      "protein": 32.987
+    }
+  }
+]
