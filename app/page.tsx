@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <iframe
       src="/app.html"
-      title="Notre Panier"
+      title="Mon panier"
       style={{
         position: "fixed",
         inset: 0,

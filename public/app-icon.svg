@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-  <title id="title">Notre Panier</title>
-  <rect width="512" height="512" rx="112" fill="#28734d"/>
-  <circle cx="256" cy="254" r="174" fill="#f8f8f3"/>
-  <path d="M157 245h198l-20 133H177l-20-133Z" fill="none" stroke="#28734d" stroke-width="24" stroke-linejoin="round"/>
-  <path d="M205 250c0-55 23-92 51-116 28 24 51 61 51 116" fill="none" stroke="#28734d" stroke-width="24" stroke-linecap="round"/>
-  <path d="M250 209c-49-3-81-27-96-68 48-2 82 17 103 57" fill="#75a985" stroke="#28734d" stroke-width="14" stroke-linejoin="round"/>
-  <path d="M263 190c17-48 48-75 94-82-3 48-29 82-78 101" fill="#9dbd88" stroke="#28734d" stroke-width="14" stroke-linejoin="round"/>
-  <path d="M203 292v43M256 292v43M309 292v43" stroke="#28734d" stroke-width="18" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img" aria-label="Mon panier"><rect width="1254" height="1254" rx="240" fill="#28734d"/><g fill="none" stroke="#ffffff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"><path d="M168 263H304L445 759H981L1056 412H354"/><path d="M550 412V759M715 412V759M878 412V759M392 587H1017" stroke-width="43"/><path d="M445 759L385 922H952"/></g><g fill="#ffffff"><circle cx="445" cy="1015" r="64"/><circle cx="855" cy="1015" r="64"/></g></svg>

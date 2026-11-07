@@ -236,9 +236,9 @@
       });
       const recipient=data.invitation.email;
       const household=households.find(h=>h.id===activeHouseholdId);
-      const subject='Invitation à Notre Panier';
+      const subject='Invitation à Mon panier';
       const link=new URL('/',window.location.href).href;
-      const message='Bonjour,\n\nJe vous invite à rejoindre le foyer « '+(household?.name||'Notre foyer')+' » dans Notre Panier pour partager nos menus et nos listes d’épicerie.\n\nOuvrez ce lien : '+link+'\n\nConnectez-vous avec le compte ChatGPT associé à cette adresse : '+recipient+'. Puis choisissez le foyer dans « Connexion au foyer ».\n\nSi l’accès au site est refusé, contactez-moi pour que je vous autorise dans les paramètres de partage du site.\n';
+      const message='Bonjour,\n\nJe vous invite à rejoindre le foyer « '+(household?.name||'Notre foyer')+' » dans Mon panier pour partager nos menus et nos listes d’épicerie.\n\nOuvrez ce lien : '+link+'\n\nConnectez-vous avec le compte ChatGPT associé à cette adresse : '+recipient+'. Puis choisissez le foyer dans « Connexion au foyer ».\n\nSi l’accès au site est refusé, contactez-moi pour que je vous autorise dans les paramètres de partage du site.\n';
       dialog.innerHTML='<h2>Invitation prête à envoyer</h2><p>L’accès au foyer est enregistré pour <strong>'+esc(recipient)+'</strong>.</p><p><strong>Aucun courriel n’a encore été envoyé.</strong> Ouvrez votre application de courriel, puis appuyez sur Envoyer.</p><p>Pour un site privé, autorisez aussi cette adresse dans les paramètres de partage du site. Le message ci-dessous ne remplace pas cette autorisation.</p><label>Message à transmettre<textarea id="householdInvitationMessage" readonly rows="9"></textarea></label><div class="household-invitation-actions"><a id="householdInvitationEmail" class="primary">Ouvrir le courriel</a><button type="button" class="secondary" id="householdInvitationCopy">Copier le message</button></div><p id="householdInvitationFeedback" role="status" aria-live="polite"></p><div class="household-dialog-actions"><button type="button" class="secondary" onclick="householdDialog.close()">Fermer</button></div>';
       const textarea=dialog.querySelector('textarea');
       textarea.value=message;

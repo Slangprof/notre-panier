@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Notre Panier",
+  title: "Mon panier",
   description: "Planification privée et partagée des repas et de l’épicerie.",
   icons: {
-    icon: "/cart-icon-32.png",
-    shortcut: "/cart-icon-192.png",
-    apple: "/cart-icon-180.png",
+    icon: "/mon-panier-icon-32.png",
+    shortcut: "/mon-panier-icon-192.png",
+    apple: "/mon-panier-icon-180.png",
   },
 };
 
