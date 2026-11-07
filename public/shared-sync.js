@@ -12,6 +12,7 @@
   let statusMessage='Connexion…';
   let statusKind='';
 
+  window.canModifyRecipes=()=>activeRole==='owner'||activeRole==='member';
   function clone(value){return JSON.parse(JSON.stringify(value))}
   function setStatus(message,kind=''){
     statusMessage=message;
@@ -285,7 +286,7 @@
     }catch{}
   }
   const baseRender=render;
-  render=function(){baseRender();mountHouseholdButton()};
+  render=function(){pruneDeletedRecipeSelections();baseRender();mountHouseholdButton()};
   bootstrap();
   setInterval(poll,7000);
 })();
