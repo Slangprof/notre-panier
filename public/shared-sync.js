@@ -198,7 +198,7 @@
     if(kind==='create'){
       dialog.innerHTML='<h2>Créer un foyer</h2><form onsubmit="submitHouseholdCreate(event)"><label>Nom du foyer<input name="name" maxlength="80" required placeholder="Ex. : Foyer de Camille"></label><div class="household-dialog-actions"><button type="button" class="secondary" onclick="householdDialog.close()">Annuler</button><button class="primary" type="submit">Créer</button></div></form>';
     }else{
-      dialog.innerHTML='<h2>Inviter une personne</h2><form onsubmit="submitHouseholdInvite(event)"><label>Adresse courriel<input name="email" type="email" maxlength="254" required placeholder="nom@exemple.com"></label><label>Rôle<select name="role"><option value="member">Membre — peut modifier</option><option value="viewer">Lecteur — consultation seulement</option></select></label><p><small>L’accès privé au site devra aussi être autorisé avant la première connexion.</small></p><div class="household-dialog-actions"><button type="button" class="secondary" onclick="householdDialog.close()">Annuler</button><button class="primary" type="submit">Préparer l’invitation</button></div></form>';
+      dialog.innerHTML='<h2>Inviter une personne</h2><form onsubmit="submitHouseholdInvite(event)"><label>Adresse courriel<input name="email" type="email" maxlength="254" required placeholder="nom@exemple.com"></label><label>Rôle<select name="role"><option value="member">Membre — peut modifier</option><option value="viewer">Lecteur — consultation seulement</option></select></label><p><small>Après cette étape, ouvrez votre application de courriel pour envoyer le message. Aucun courriel n’est envoyé automatiquement. L’accès au site privé doit aussi être autorisé dans ses paramètres de partage.</small></p><div class="household-dialog-actions"><button type="button" class="secondary" onclick="householdDialog.close()">Annuler</button><button class="primary" type="submit">Préparer l’invitation</button></div></form>';
     }
     dialog.showModal();
     setTimeout(()=>dialog.querySelector('input')?.focus(),0);
@@ -220,16 +220,42 @@
   };
   window.submitHouseholdInvite=async function(event){
     event.preventDefault();
-    const email=event.target.elements.email.value.trim();
-    const role=event.target.elements.role.value;
-    if(!email)return;
+    const form=event.target;
+    const email=form.elements.email.value.trim();
+    const role=form.elements.role.value;
+    const submit=form.querySelector('button[type="submit"]');
+    if(!email||submit.disabled)return;
+    submit.disabled=true;
+    const dialog=document.getElementById('householdDialog');
+    let error=dialog.querySelector('[role="alert"]');
+    if(!error){error=document.createElement('p');error.setAttribute('role','alert');form.appendChild(error)}
+    error.textContent='';
     try{
-      await requestJson('/api/households/'+encodeURIComponent(activeHouseholdId)+'/invitations',{
+      const data=await requestJson('/api/households/'+encodeURIComponent(activeHouseholdId)+'/invitations',{
         method:'POST',body:JSON.stringify({email,role})
       });
-      document.getElementById('householdDialog').close();
-      setStatus('Invitation au foyer préparée; accès au site à autoriser.','ok');
-    }catch{setStatus('L’invitation n’a pas pu être créée.','error')}
+      const recipient=data.invitation.email;
+      const household=households.find(h=>h.id===activeHouseholdId);
+      const subject='Invitation à Notre Panier';
+      const link=new URL('/',window.location.href).href;
+      const message='Bonjour,\n\nJe vous invite à rejoindre le foyer « '+(household?.name||'Notre foyer')+' » dans Notre Panier pour partager nos menus et nos listes d’épicerie.\n\nOuvrez ce lien : '+link+'\n\nConnectez-vous avec le compte ChatGPT associé à cette adresse : '+recipient+'. Puis choisissez le foyer dans « Connexion au foyer ».\n\nSi l’accès au site est refusé, contactez-moi pour que je vous autorise dans les paramètres de partage du site.\n';
+      dialog.innerHTML='<h2>Invitation prête à envoyer</h2><p>L’accès au foyer est enregistré pour <strong>'+esc(recipient)+'</strong>.</p><p><strong>Aucun courriel n’a encore été envoyé.</strong> Ouvrez votre application de courriel, puis appuyez sur Envoyer.</p><p>Pour un site privé, autorisez aussi cette adresse dans les paramètres de partage du site. Le message ci-dessous ne remplace pas cette autorisation.</p><label>Message à transmettre<textarea id="householdInvitationMessage" readonly rows="9"></textarea></label><div class="household-invitation-actions"><a id="householdInvitationEmail" class="primary">Ouvrir le courriel</a><button type="button" class="secondary" id="householdInvitationCopy">Copier le message</button></div><p id="householdInvitationFeedback" role="status" aria-live="polite"></p><div class="household-dialog-actions"><button type="button" class="secondary" onclick="householdDialog.close()">Fermer</button></div>';
+      const textarea=dialog.querySelector('textarea');
+      textarea.value=message;
+      const mail=dialog.querySelector('#householdInvitationEmail');
+      mail.href='mailto:'+encodeURIComponent(recipient)+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(message);
+      const feedback=dialog.querySelector('#householdInvitationFeedback');
+      mail.addEventListener('click',()=>{feedback.textContent='Terminez l’envoi dans votre application de courriel. Si elle ne s’ouvre pas, copiez le message.'});
+      dialog.querySelector('#householdInvitationCopy').addEventListener('click',async()=>{
+        try{await navigator.clipboard.writeText(message);feedback.textContent='Message copié. Collez-le dans un courriel ou un message à cette personne.'}
+        catch{textarea.focus();textarea.select();feedback.textContent='Sélectionnez et copiez le texte ci-dessus pour le transmettre.'}
+      });
+      mail.focus();
+      setStatus('Accès au foyer enregistré; invitation à transmettre.','ok');
+    }catch(failure){
+      error.textContent=failure.status===403?'Seul le propriétaire du foyer peut inviter une personne.':failure.status===401?'Votre connexion a expiré. Rechargez la page et reconnectez-vous.':failure.status===400?'Vérifiez l’adresse courriel.':'L’invitation n’a pas pu être enregistrée. Réessayez.';
+      submit.disabled=false;
+    }
   };
   window.importLocalData=async function(){
     if(!activeHouseholdId)return;

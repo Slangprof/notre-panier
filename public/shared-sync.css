@@ -15,3 +15,8 @@
 .household-dialog-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:8px}
 @media(max-width:850px){#nav{flex-wrap:wrap}.household-nav-button{margin-left:12px}}
 @media(max-width:560px){.household-nav-button{width:100%;margin:6px 0 0!important;text-align:center}}
+
+.household-dialog textarea{box-sizing:border-box;width:100%;border:1px solid #bdc9bc;border-radius:9px;padding:10px;font:inherit;resize:vertical}
+.household-invitation-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.household-invitation-actions a{display:inline-block;text-decoration:none;padding:10px 14px;border-radius:9px;background:var(--green);color:white}
+.household-dialog [role="alert"]{color:#9b3b32}
