@@ -5,9 +5,9 @@ export const metadata: Metadata = {
   title: "Notre Panier",
   description: "Planification privée et partagée des repas et de l’épicerie.",
   icons: {
-    icon: "/app-icon-512.png",
-    shortcut: "/app-icon-512.png",
-    apple: "/app-icon-512.png",
+    icon: "/cart-icon-32.png",
+    shortcut: "/cart-icon-192.png",
+    apple: "/cart-icon-180.png",
   },
 };
 
