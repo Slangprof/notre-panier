@@ -17,3 +17,5 @@ nav{flex-wrap:wrap}.compare-toolbar{display:flex;align-items:end;justify-content
 .compare-offer>.compare-actions .secondary{padding:6px 9px}.compare-offer>.compare-actions .link,.compare-offer>.compare-actions .remove{padding:4px 9px}
 @media(max-width:1050px){.compare-offer{grid-template-columns:120px 145px minmax(0,1fr) 150px;gap:12px}.compare-offer>.compare-actions{grid-column:auto;width:150px;border-top:0;padding-top:0}}
 @media(max-width:700px){.compare-offer{grid-template-columns:minmax(0,1fr) 145px}.compare-offer-top{grid-column:1;grid-row:1}.compare-pricing{grid-column:1;grid-row:2;text-align:left}.compare-description{grid-column:1;grid-row:3}.compare-offer>.compare-actions{grid-column:2;grid-row:1/4;width:145px}.compare-store-logo{width:100px;height:40px}}
+
+.maxi-competitor-menu{border:1px solid var(--line);border-radius:8px;padding:12px;margin:12px 0}.maxi-competitor-menu summary{cursor:pointer;color:var(--green);font-weight:600}.maxi-competitor-menu .compare-competitors{max-height:260px;overflow:auto;padding:12px 0}.compare-settings select{max-width:100%;width:100%;padding:10px}

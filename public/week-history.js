@@ -97,7 +97,7 @@
     if(!viewingCurrent){
       app.innerHTML=head+'<div class="sectiontitle"><h2>Recettes · '+esc(dateLabel(selectedWeekKey))+'</h2></div><p class="history-note">Les recettes sélectionnées pour cette semaine sont conservées ici.</p><div class="history-recipes">'+historyRecipesMarkup(selectedWeekKey)+'</div>';
     }else{
-      app.innerHTML=head+'<div class="sectiontitle"><h2>Nos soupers · '+esc(dateLabel(currentWeekKey))+'</h2><small>« On reçoit » ajoute 2 portions</small></div><div class="week">'+state.menu.map((recipeIndex,index)=>card(recipes[recipeIndex],index,true)).join('')+'</div><div class="sectiontitle"><h2>Les petites douceurs</h2><small>À préparer pour la semaine</small></div><div class="extras">'+plannedDessertsMarkup()+'</div><div class="bottom"><div><b>Du menu au panier.</b><br><small>Regroupez les ingrédients, puis ajoutez vos essentiels.</small></div><button class="primary" onclick="generate()">Préparer notre liste →</button></div>';
+      app.innerHTML=head+'<div class="sectiontitle"><h2>Nos soupers · '+esc(dateLabel(currentWeekKey))+'</h2><small>« On reçoit » ajoute 2 portions</small></div><div class="week">'+state.menu.map((recipeIndex,index)=>card(recipes[recipeIndex],index,true)).join('')+'</div><div class="sectiontitle"><h2>Les petites douceurs</h2></div><div class="extras">'+plannedDessertsMarkup()+'</div><div class="bottom"><div><b>Du menu au panier.</b><br><small>Regroupez les ingrédients, puis ajoutez vos essentiels.</small></div><button class="primary" onclick="generate()">Préparer notre liste →</button></div>';
     }
     app.innerHTML+='<footer>Mon panier · Données conservées dans ce navigateur</footer>';
   }
