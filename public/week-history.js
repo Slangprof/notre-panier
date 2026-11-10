@@ -81,9 +81,6 @@
     return keys.map(key=>'<option value="'+esc(key)+'" '+(key===selectedWeekKey?'selected':'')+'>'+(key===currentWeekKey?'Semaine actuelle · ':'')+esc(dateLabel(key))+'</option>').join('');
   }
 
-  function groceryPicker(){
-    return '<label class="pill grocery-picker"><span>🛒 Épicerie le</span><select class="grocery-day-select" aria-label="Jour de l’épicerie" onchange="setGroceryDay(this.value)">'+days.map((day,index)=>'<option value="'+index+'" '+(index===state.groceryDay?'selected':'')+'>'+day.toLowerCase()+'</option>').join('')+'</select></label>';
-  }
 
   function historyRecipesMarkup(key){
     const week=normalizeWeek(state.weeks[key]);
@@ -96,7 +93,7 @@
   function renderWeekPage(){
     const viewingCurrent=selectedWeekKey===currentWeekKey;
     const toolbar='<div class="week-toolbar"><label for="weekHistory">Consulter une semaine</label><select id="weekHistory" onchange="viewWeek(this.value)">'+weekOptions()+'</select></div>';
-    const head='<div class="eyebrow" style="text-transform:none">NOTRE CUISINE</div><div class="top"><div><h1>Une belle semaine à table.</h1></div>'+groceryPicker()+'</div>'+toolbar;
+    const head='<div class="eyebrow" style="text-transform:none">NOTRE CUISINE</div><div class="top"><div><h1>Une belle semaine à table.</h1></div>'+'</div>'+toolbar;
     if(!viewingCurrent){
       app.innerHTML=head+'<div class="sectiontitle"><h2>Recettes · '+esc(dateLabel(selectedWeekKey))+'</h2></div><p class="history-note">Les recettes sélectionnées pour cette semaine sont conservées ici.</p><div class="history-recipes">'+historyRecipesMarkup(selectedWeekKey)+'</div>';
     }else{
