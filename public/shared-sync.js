@@ -23,15 +23,8 @@
     el.dataset.kind=kind;
   }
   function mountHouseholdButton(){
-    const nav=document.getElementById('nav');
     const headerSlot=document.getElementById('householdHeaderSlot');
-    if(!nav||!headerSlot)return;
-    if(!document.getElementById('kitchenTagline')){
-      const tagline=document.createElement('span');
-      tagline.id='kitchenTagline';
-      tagline.textContent='Notre cuisine, notre semaine';
-      nav.appendChild(tagline);
-    }
+    if(!headerSlot)return;
     let button=document.getElementById('householdNavButton');
     if(!button){
       button=document.createElement('button');
