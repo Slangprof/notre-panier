@@ -1,4 +1,4 @@
-.household-nav-button{margin-left:auto;border:1px solid #bdc9bc!important;background:#f8faf6!important;color:var(--green)!important;font-weight:650;white-space:nowrap}
+.household-nav-button{padding:12px 20px;border-radius:24px;border:1px solid #bdc9bc!important;background:#f8faf6!important;color:var(--green)!important;font-weight:650;white-space:nowrap}
 .household-nav-button::before{content:'🏠 ';font-size:14px}
 .shared-household-status{margin:14px 0 0;font-size:12px;color:var(--muted)}
 .shared-household-status[data-kind="error"]{color:#9b3b32}
@@ -13,10 +13,12 @@
 .household-manager-actions{display:grid;gap:8px}
 .household-manager-actions button{text-align:left}
 .household-dialog-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:8px}
-@media(max-width:850px){#nav{flex-wrap:wrap}.household-nav-button{margin-left:12px}}
-@media(max-width:560px){.household-nav-button{width:100%;margin:6px 0 0!important;text-align:center}}
+@media(max-width:850px){#nav{flex-wrap:wrap}#kitchenTagline{margin-left:0;font-size:12px}.household-nav-button{padding:10px 12px;font-size:13px}}
+@media(max-width:560px){#householdHeaderSlot{margin-left:auto}.household-nav-button{font-size:12px}}
 
 .household-dialog textarea{box-sizing:border-box;width:100%;border:1px solid #bdc9bc;border-radius:9px;padding:10px;font:inherit;resize:vertical}
 .household-invitation-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .household-invitation-actions a{display:inline-block;text-decoration:none;padding:10px 14px;border-radius:9px;background:var(--green);color:white}
 .household-dialog [role="alert"]{color:#9b3b32}
+
+#householdHeaderSlot{display:flex;align-items:center}#nav #kitchenTagline{align-self:center;margin-left:auto;padding:0 12px;color:var(--muted);font-size:13px;text-align:center}@media(max-width:850px){#nav #kitchenTagline{margin-left:0;font-size:12px}}

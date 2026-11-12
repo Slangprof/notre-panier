@@ -24,7 +24,14 @@
   }
   function mountHouseholdButton(){
     const nav=document.getElementById('nav');
-    if(!nav)return;
+    const headerSlot=document.getElementById('householdHeaderSlot');
+    if(!nav||!headerSlot)return;
+    if(!document.getElementById('kitchenTagline')){
+      const tagline=document.createElement('span');
+      tagline.id='kitchenTagline';
+      tagline.textContent='Notre cuisine, notre semaine';
+      nav.appendChild(tagline);
+    }
     let button=document.getElementById('householdNavButton');
     if(!button){
       button=document.createElement('button');
@@ -33,7 +40,7 @@
       button.type='button';
       button.textContent='Connexion au foyer';
       button.addEventListener('click',openHouseholdManager);
-      nav.appendChild(button);
+      headerSlot.appendChild(button);
     }
   }
   function managerMarkup(){
