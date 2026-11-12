@@ -34,7 +34,7 @@ function printWeeklyShopping(){const rows=weeklyRows();if(!rows.length||rows.som
 openShoppingPrint=openStorePlan=function(){page='list';listView='active';render()};
 printShoppingList=printStorePlan=printWeeklyShopping;
 const beforeSimpleSearch=searchWeeklyDeals;
-searchWeeklyDeals=async function(){ensureSimpleShopping();await beforeSimpleSearch();if(page==='list')render()};
+searchWeeklyDeals=async function(items=null){ensureSimpleShopping();await beforeSimpleSearch(items);if(page==='list')render()};
 const beforeSimpleLiveRender=renderLiveDeals;
 renderLiveDeals=function(){beforeSimpleLiveRender();if(page==='list'){let el=document.getElementById('liveDealsResults');if(el)el.textContent=liveDeals?(liveDealsBusy?`${liveDeals.done||0} / ${liveDeals.total||0} articles recherchés` :liveDeals.message||''):''}};
 
