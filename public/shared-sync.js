@@ -79,7 +79,7 @@
   function hideImport(){importAvailable=false;renderManager()}
   function emptyHouseholdState(){
     const next=clone(state);
-    next.menu=Array(7).fill(null);
+    next.menu=Array(7).fill(null);next.lunchMenu=Array(7).fill(null);next.lunchPortions=Array(7).fill(3);delete next.generatedMenuSignature;
     next.portions=Array(7).fill(3);
     next.list=[];
     next.extras=[false,false];

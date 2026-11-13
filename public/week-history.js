@@ -12,13 +12,15 @@
   }
 
   function blankWeek(){
-    return {menu:Array(7).fill(null),portions:Array(7).fill(3),plannedDesserts:[]};
+    return {menu:Array(7).fill(null),portions:Array(7).fill(3),lunchMenu:Array(7).fill(null),lunchPortions:Array(7).fill(3),plannedDesserts:[]};
   }
 
   function snapshot(){
     return {
       menu:Array.isArray(state.menu)?state.menu.slice(0,7):blankWeek().menu,
       portions:Array.isArray(state.portions)?state.portions.slice(0,7):blankWeek().portions,
+      lunchMenu:(state.lunchMenu||blankWeek().lunchMenu).slice(),
+      lunchPortions:(state.lunchPortions||blankWeek().lunchPortions).slice(),
       plannedDesserts:Array.isArray(state.plannedDesserts)?JSON.parse(JSON.stringify(state.plannedDesserts)):[]
     };
   }
@@ -28,12 +30,15 @@
     return {
       menu:Array.isArray(value?.menu)?value.menu.slice(0,7):fallback.menu,
       portions:Array.isArray(value?.portions)?value.portions.slice(0,7):fallback.portions,
+      lunchMenu:Array.isArray(value?.lunchMenu)?value.lunchMenu.slice(0,7):fallback.lunchMenu,
+      lunchPortions:Array.isArray(value?.lunchPortions)?value.lunchPortions.slice(0,7):fallback.lunchPortions,
       plannedDesserts:Array.isArray(value?.plannedDesserts)?value.plannedDesserts:[]
     };
   }
 
   function loadWeek(value){
     const week=normalizeWeek(value);
+    state.lunchMenu=week.lunchMenu;state.lunchPortions=week.lunchPortions;
     state.menu=week.menu;
     state.portions=week.portions;
     state.plannedDesserts=week.plannedDesserts;
@@ -92,14 +97,9 @@
 
   function renderWeekPage(){
     const viewingCurrent=selectedWeekKey===currentWeekKey;
-    const toolbar='<div class="week-toolbar"><label for="weekHistory">Consulter une semaine</label><select id="weekHistory" onchange="viewWeek(this.value)">'+weekOptions()+'</select></div>';
-    const head='<div class="eyebrow" style="text-transform:none">NOTRE CUISINE</div><div class="top"><div><h1>Une belle semaine à table.</h1></div>'+'</div>'+toolbar;
-    if(!viewingCurrent){
-      app.innerHTML=head+'<div class="sectiontitle"><h2>Recettes · '+esc(dateLabel(selectedWeekKey))+'</h2></div><p class="history-note">Les recettes sélectionnées pour cette semaine sont conservées ici.</p><div class="history-recipes">'+historyRecipesMarkup(selectedWeekKey)+'</div>';
-    }else{
-      app.innerHTML=head+'<div class="sectiontitle"><h2>Nos soupers · '+esc(dateLabel(currentWeekKey))+'</h2></div><div class="week">'+state.menu.map((recipeIndex,index)=>card(recipes[recipeIndex],index,true)).join('')+'</div><div class="sectiontitle"><h2>Les petites douceurs</h2></div><div class="extras">'+plannedDessertsMarkup()+'</div><div class="bottom"><div><b>Du menu au panier.</b><br><small>Regroupez les ingrédients, puis ajoutez vos essentiels.</small></div><button class="primary" onclick="generate()">Préparer notre liste →</button></div>';
-    }
-    app.innerHTML+='<footer>Mon panier · Données conservées dans ce navigateur</footer>';
+    const target=viewingCurrent?state:normalizeWeek(state.weeks[selectedWeekKey]);
+    app.innerHTML=`<div class="workspace-heading"><div><p class="kicker">À TABLE CETTE SEMAINE</p><h1>Ma semaine</h1><p>${esc(dateLabel(selectedWeekKey))} · ${allScheduledMeals(target).filter(x=>Number.isInteger(x.index)).length} / 14 repas prévus</p></div><label class="history-control">Consulter une semaine<select id="weekHistory" onchange="viewWeek(this.value)">${weekOptions()}</select></label></div>${viewingCurrent?`<div class="week-actionbar"><span>Deux repas par jour, toute la semaine.</span><div><button class="secondary" onclick="openMenuSuggestions()">Idées de repas</button><button class="primary" onclick="workspaceGo('grocery')">Préparer mon épicerie →</button></div></div>`:'<p class="history-note">Semaine archivée · consultation seulement.</p>'}${mealBoardMarkup(target,!viewingCurrent,selectedWeekKey)}<details class="workspace-panel sweets"><summary>Desserts et collations</summary>${viewingCurrent?'<div class="extras">'+plannedDessertsMarkup()+'</div>':historyRecipesMarkup(selectedWeekKey)}</details>`;
+    window.viewingCurrentMealWeek=viewingCurrent;
   }
 
   window.viewWeek=function(key){

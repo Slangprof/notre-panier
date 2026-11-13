@@ -24,3 +24,11 @@ Les comparaisons portent uniquement sur les offres enregistrées, vérifiées et
 ## Vérification
 
 `node --test tests/*.test.mjs` couvre les prix, les alternatives, le calcul des emballages, les scénarios, les besoins nets, la liste et l’impression, les reçus et la consommation du stock. Vérification manuelle de l’ajout au stock, des préférences, du choix d’un repas et de la génération de la liste dans la prévisualisation.
+
+## Refonte du 13 novembre 2026
+
+L’accueil présente les sept journées avec deux créneaux indépendants, dîner et souper. Les soupers existants restent dans `menu`/`portions`; les dîners utilisent `lunchMenu`/`lunchPortions`. L’historique conserve les deux créneaux et initialise des dîners vides pour les anciennes semaines. Les fiches de recette et les suggestions ciblent un repas précis. Les ingrédients des 14 repas sont pris en compte, sauf ceux déjà cuisinés. Les identifiants des soupers cuisinés restent compatibles; les dîners ajoutent le suffixe `:lunch`.
+
+Navigation principale : Ma semaine, Mon épicerie, Recettes, À la maison, Réglages. Mon épicerie guide six étapes : stock, aubaines, repas, liste, magasins, courses. Les préférences et favoris sont centralisés dans les réglages. La liste préparatoire sépare le besoin net de l’attribution des magasins; la vue courses regroupe les achats par succursale. Les prix et les égalisations conservent leurs règles de vérification.
+
+Validation : tests automatiques du moteur, des achats, des quantités, des deux créneaux et de l’historique; choix de dîner/souper, rechargement, liste générée, archives, réglages et étapes vérifiés dans le navigateur. Mise en page vérifiée à 834 px et 390 px. La synchronisation entre deux comptes réels n’a pas été rejouée; les nouveaux champs utilisent la couche de sauvegarde et de partage du foyer existante.
