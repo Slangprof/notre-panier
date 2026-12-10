@@ -240,6 +240,42 @@ function render(){applyPanierUpdate();pruneDeletedRecipeSelections();if(page==='
   const previous = recipes.findIndex(recipe => recipe.url === appleButter.url || /^https?:\/\/(?:www\.)?chefcuisto\.com\/recette\/beurre-aux-pommes\/?$/.test(recipe.url) || /^beurre (aux|de) pommes?( à la mijoteuse)?$/i.test(recipe.name));
   if (previous < 0) recipes.push(appleButter);
   else recipes[previous] = appleButter;
+  const pestoChickenFlatbread = {
+  "name": "Pain plat au poulet au pesto et mozzarella fraîche",
+  "storageKey": "steelhead-pain-plat-poulet-pesto-mozzarella",
+  "category": "Plats principaux",
+  "origin": "internet",
+  "icon": "🍕",
+  "bg": "#f5eee4",
+  "base": 4,
+  "time": 35,
+  "source": "Steelhead Diner",
+  "url": "https://www.steelheaddiner.com/recipes/pesto-chicken-and-fresh-mozzarella-flatbread-recipe/",
+  "image": "https://www.steelheaddiner.com/wp-content/uploads/media/03/1723314-pesto-chicken-and-fresh-mozzarella-flatbread-recipe-steelheaddiner-650x650.jpg",
+  "note": "Pour 4 personnes (quantités doublées par rapport au rendement de 2 portions de la source). Préparation : 20 min. Cuisson : 15 min. Quantité de mozzarella et de glaçage balsamique à ajuster selon le goût.",
+  "items": [
+    ["Poitrines de poulet", "4", "Viandes et poissons"],
+    ["Pains plats frais", "2", "Boulangerie"],
+    ["Pesto du commerce", "4 c. à soupe", "Sauces, condiments et assaisonnements"],
+    ["Échalotes", "4", "Fruits et légumes"],
+    ["Mozzarella fraîche, râpée à la main", "au goût", "Produits laitiers"],
+    ["Huile d’olive", "pour la cuisson", "Garde-manger"],
+    ["Glaçage balsamique", "au goût", "Sauces, condiments et assaisonnements"],
+    ["Assaisonnement tout usage", "au goût", "Garde-manger"],
+    ["Sel et poivre", "au goût", "Garde-manger"],
+    ["Roquette fraîche", "pour garnir", "Fruits et légumes"]
+  ],
+  "steps": [
+    ["Cuire le poulet", "Assaisonner le poulet de sel, de poivre et d’assaisonnement tout usage. Le faire dorer à la poêle à feu moyen et le cuire complètement, environ 10 à 12 minutes selon l’épaisseur. L’effilocher ou le couper en dés, puis le mélanger au pesto."],
+    ["Faire dorer les échalotes", "Couper les échalotes en fines rondelles. Les faire frire dans un peu d’huile d’olive jusqu’à ce qu’elles soient croustillantes et dorées. Ajouter un filet de glaçage balsamique."],
+    ["Garnir les pains plats", "Déposer les pains plats sur une plaque. Étaler une mince couche de pesto, puis répartir la mozzarella, le poulet au pesto et les échalotes croustillantes."],
+    ["Cuire au four", "Cuire à 200 °C (400 °F) pendant 8 à 10 minutes, jusqu’à ce que le fromage soit fondu et que les bords soient dorés."],
+    ["Servir", "Garnir de roquette fraîche et ajouter un dernier filet de glaçage balsamique."]
+  ]
+};
+  const existingFlatbread = recipes.findIndex(recipe => recipe.url === pestoChickenFlatbread.url);
+  if (existingFlatbread < 0) recipes.push(pestoChickenFlatbread);
+  else recipes[existingFlatbread] = pestoChickenFlatbread;
   render();
 }
 </script></html>
