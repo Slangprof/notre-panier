@@ -4,3 +4,9 @@
 .quick-shopping-entry{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.quick-shopping-entry h2{margin:0 0 8px}.quick-shopping-entry p{margin:0;font-size:14px}.quick-shopping-entry>div:last-child{display:flex;gap:10px;flex-wrap:wrap}
 
 #stopQuickSearch[hidden]{display:none!important}
+
+.weekly-buy-row{grid-template-columns:22px minmax(180px,1fr) 115px 85px minmax(150px,230px) 75px}
+.weekly-buy-row .weekly-reebee{display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px 10px;font-size:12px;text-decoration:none;white-space:nowrap}
+.weekly-reebee:focus-visible{outline:3px solid #b66b1d;outline-offset:3px}
+@media(max-width:950px){.weekly-buy-row{grid-template-columns:22px minmax(0,1fr) 100px}.weekly-buy-row .weekly-reebee{grid-column:2;grid-row:2;justify-self:start}.weekly-buy-row select{grid-column:2 / 4;grid-row:3}.weekly-buy-row .remove{grid-column:3;grid-row:2}}
+@media(max-width:450px){.weekly-buy-row{grid-template-columns:20px minmax(0,1fr) 80px}}
