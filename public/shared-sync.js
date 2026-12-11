@@ -84,7 +84,7 @@
     next.list=[];
     next.extras=[false,false];
     next.plannedDesserts=[];
-    next.inventory=[];next.purchaseReceipts={};next.cookedMeals={};delete next.stockUndo;delete next.planSelection;delete next.menuProposal;delete next.menuUndo;delete next.plannerNotice;delete next.plannerNeedsOverrides;
+    delete next.householdLocations;delete next.householdPostal;next.inventory=[];next.purchaseReceipts={};next.cookedMeals={};delete next.stockUndo;delete next.planSelection;delete next.menuProposal;delete next.menuUndo;delete next.plannerNotice;delete next.plannerNeedsOverrides;
     next.weeks={};
     delete next.listUndo;
     return next;

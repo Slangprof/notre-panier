@@ -1,0 +1,776 @@
+[
+  {
+    "name": "Mesclun aux fraises et noisettes, vinaigrette érable et balsamique",
+    "storageKey": "classeur-20261116-mesclun",
+    "category": "Accompagnement",
+    "origin": "home",
+    "icon": "🥗",
+    "bg": "#edf5ee",
+    "time": 15,
+    "base": 4,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-mesclun.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 15 min.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Vinaigre balsamique — vinaigrette",
+        "30 ml",
+        "Garde-manger"
+      ],
+      [
+        "Sirop d’érable — vinaigrette",
+        "30 ml",
+        "Garde-manger"
+      ],
+      [
+        "Ciboulette hachée — vinaigrette",
+        "30 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Huile d’olive — vinaigrette",
+        "85 ml",
+        "Garde-manger"
+      ],
+      [
+        "Sel et poivre",
+        "Au goût",
+        "Garde-manger"
+      ],
+      [
+        "Fraises",
+        "14",
+        "Fruits et légumes"
+      ],
+      [
+        "Mesclun",
+        "750 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Noisettes",
+        "85 ml",
+        "Garde-manger"
+      ],
+      [
+        "Oignons verts émincés",
+        "2",
+        "Fruits et légumes"
+      ],
+      [
+        "Copeaux de cheddar ou de parmesan",
+        "Au goût",
+        "Produits laitiers"
+      ],
+      [
+        "Poivre du moulin",
+        "Au goût",
+        "Garde-manger"
+      ]
+    ],
+    "steps": [
+      [
+        "Vinaigrette",
+        "Dans un saladier, fouetter ensemble le vinaigre balsamique, le sirop d’érable, la ciboulette, l’huile d’olive, le sel et le poivre."
+      ],
+      [
+        "Salade",
+        "Couper les fraises en deux. Les déposer dans le saladier avec le mesclun, les noisettes et les oignons verts. Remuer."
+      ],
+      [
+        "Servir",
+        "Au moment de servir, parsemer de copeaux de fromage et saupoudrer de poivre frais moulu."
+      ]
+    ]
+  },
+  {
+    "name": "Salade de bébés épinards et pommes à l’asiatique",
+    "storageKey": "classeur-20261116-epinards",
+    "category": "Lunch",
+    "origin": "home",
+    "icon": "🥗",
+    "bg": "#edf5ee",
+    "time": 40,
+    "base": 4,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-epinards.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 20 min. Cuisson annoncée : 20 min. Temps de refroidissement du riz non précisé.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Riz blanc à grains longs — sec",
+        "125 ml",
+        "Garde-manger"
+      ],
+      [
+        "Pomme verte",
+        "1",
+        "Fruits et légumes"
+      ],
+      [
+        "Pomme Cortland",
+        "1",
+        "Fruits et légumes"
+      ],
+      [
+        "Bébés épinards",
+        "250 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Fèves germées",
+        "250 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Raisins secs",
+        "60 ml",
+        "Garde-manger"
+      ],
+      [
+        "Noix de cajou",
+        "60 ml",
+        "Garde-manger"
+      ],
+      [
+        "Oignon vert émincé",
+        "1",
+        "Fruits et légumes"
+      ],
+      [
+        "Ail haché — vinaigrette",
+        "5 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Miel — vinaigrette",
+        "15 ml",
+        "Garde-manger"
+      ],
+      [
+        "Jus de lime — vinaigrette",
+        "15 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Tamari ou sauce soya — vinaigrette",
+        "30 ml",
+        "Garde-manger"
+      ],
+      [
+        "Huile de sésame non grillé — vinaigrette",
+        "60 ml",
+        "Garde-manger"
+      ],
+      [
+        "Sel et poivre",
+        "Au goût",
+        "Garde-manger"
+      ]
+    ],
+    "steps": [
+      [
+        "Cuire le riz",
+        "Cuire le riz selon le mode de préparation indiqué sur l’emballage. Laisser refroidir."
+      ],
+      [
+        "Préparer la vinaigrette et les pommes",
+        "Fouetter l’ail, le miel, le jus de lime, le tamari ou la sauce soya, l’huile de sésame, le sel et le poivre dans un saladier. Émincer les pommes, les déposer dans le saladier et remuer."
+      ],
+      [
+        "Assembler",
+        "Incorporer le riz refroidi, les bébés épinards, les fèves germées, les raisins secs, les noix de cajou et l’oignon vert."
+      ]
+    ]
+  },
+  {
+    "name": "Croque-thon du samedi midi",
+    "storageKey": "classeur-20261116-croque-thon",
+    "category": "Lunch",
+    "origin": "home",
+    "icon": "🥪",
+    "bg": "#edf5ee",
+    "time": 22,
+    "base": 4,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-croque-thon.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 20 min. Cuisson annoncée : 2 min. La méthode précise 2 à 3 min de gratinage, en plus du pain à dorer. La fiche indique du papier parchemin sous le gril : utiliser plutôt une plaque compatible avec le gril, sans papier parchemin.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Tranches épaisses de pain",
+        "4",
+        "Boulangerie"
+      ],
+      [
+        "Tomates coupées en tranches",
+        "3",
+        "Fruits et légumes"
+      ],
+      [
+        "Mélange de mozzarella et cheddar râpés",
+        "250 ml",
+        "Produits laitiers"
+      ],
+      [
+        "Thon en conserve (170 g chacune), égoutté",
+        "2 boîtes",
+        "Poissonnerie"
+      ],
+      [
+        "Persil haché",
+        "15 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Aneth haché",
+        "15 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Poivron rouge coupé en dés",
+        "0.5",
+        "Fruits et légumes"
+      ],
+      [
+        "Oignon rouge coupé en dés",
+        "0.5",
+        "Fruits et légumes"
+      ],
+      [
+        "Branche de céleri",
+        "0.5",
+        "Fruits et légumes"
+      ],
+      [
+        "Mayonnaise",
+        "85 ml",
+        "Garde-manger"
+      ],
+      [
+        "Sel et poivre",
+        "Au goût",
+        "Garde-manger"
+      ]
+    ],
+    "steps": [
+      [
+        "Préchauffer",
+        "Préchauffer le four à la position gril (broil)."
+      ],
+      [
+        "Préparer la garniture",
+        "Mélanger le thon, le persil, l’aneth, le poivron rouge, l’oignon rouge, le céleri, la mayonnaise, le sel et le poivre. Faire dorer les tranches de pain sur la grille supérieure du four, sous le gril."
+      ],
+      [
+        "Garnir",
+        "Déposer le pain sur une plaque de cuisson. Répartir les tomates et la préparation au thon sur le pain, puis couvrir de fromage râpé."
+      ],
+      [
+        "Gratiner",
+        "Faire gratiner au four de 2 à 3 minutes."
+      ]
+    ]
+  },
+  {
+    "name": "Grilled cheese au poulet et confit d’oignons",
+    "storageKey": "classeur-20261116-grilled-cheese",
+    "category": "Lunch",
+    "origin": "home",
+    "icon": "🥪",
+    "bg": "#edf5ee",
+    "time": 19,
+    "base": 4,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-grilled-cheese.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 15 min. Cuisson annoncée : 4 min. La méthode précise 2 à 3 min de chaque côté, soit 4 à 6 min.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Tranches de pain aux olives",
+        "8",
+        "Boulangerie"
+      ],
+      [
+        "Beurre ramolli",
+        "60 ml",
+        "Produits laitiers"
+      ],
+      [
+        "Tomme du Haut-Richelieu tranchée",
+        "115 g",
+        "Produits laitiers"
+      ],
+      [
+        "Poulet cuit et émincé",
+        "500 ml",
+        "Viandes"
+      ],
+      [
+        "Confit d’oignons égoutté",
+        "185 ml",
+        "Garde-manger"
+      ]
+    ],
+    "steps": [
+      [
+        "Tartiner",
+        "Tartiner un seul côté des tranches de pain avec le beurre. Répartir les tranches de fromage sur le côté non beurré de quatre tranches de pain."
+      ],
+      [
+        "Garnir",
+        "Garnir de poulet et de confit d’oignons. Fermer les sandwichs en plaçant le côté beurré du pain à l’extérieur."
+      ],
+      [
+        "Cuire",
+        "Chauffer une poêle antiadhésive à feu moyen. Cuire les grilled cheese de 2 à 3 minutes de chaque côté, jusqu’à ce que le fromage fonde et que le pain dore."
+      ]
+    ]
+  },
+  {
+    "name": "Paninis au saumon fumé et roquette",
+    "storageKey": "classeur-20261116-panini-saumon",
+    "category": "Lunch",
+    "origin": "home",
+    "icon": "🥪",
+    "bg": "#edf5ee",
+    "time": 12,
+    "base": 4,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-panini-saumon.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 8 min. Cuisson annoncée : 4 min.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Pains panini",
+        "4",
+        "Boulangerie"
+      ],
+      [
+        "Fromage à la crème herbes et ail (contenant de 250 g)",
+        "0.5 contenant",
+        "Produits laitiers"
+      ],
+      [
+        "Roquette",
+        "500 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Saumon fumé (paquets de 120 g chacun)",
+        "2 paquets",
+        "Poissonnerie"
+      ],
+      [
+        "Oignon rouge en fines rondelles",
+        "0.5",
+        "Fruits et légumes"
+      ]
+    ],
+    "steps": [
+      [
+        "Préchauffer",
+        "Préchauffer le gril à panini à puissance moyenne."
+      ],
+      [
+        "Tartiner",
+        "Trancher les paninis en deux sur l’épaisseur. Tartiner l’intérieur des pains avec le fromage à la crème."
+      ],
+      [
+        "Garnir",
+        "Garnir de roquette, de saumon fumé et de rondelles d’oignon."
+      ],
+      [
+        "Griller",
+        "Fermer les paninis et les déposer sur la plaque. Fermer le gril et cuire environ 4 minutes."
+      ]
+    ]
+  },
+  {
+    "name": "Paninis au poulet et tapenade aux tomates séchées",
+    "storageKey": "classeur-20261116-panini-poulet",
+    "category": "Lunch",
+    "origin": "home",
+    "icon": "🥪",
+    "bg": "#edf5ee",
+    "time": 16,
+    "base": 4,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-panini-poulet.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 12 min. Cuisson annoncée : 4 min.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Crème sure",
+        "125 ml",
+        "Produits laitiers"
+      ],
+      [
+        "Tapenade aux tomates séchées (de type Sardo)",
+        "60 ml",
+        "Garde-manger"
+      ],
+      [
+        "Ciboulette hachée",
+        "45 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Poulet cuit coupé en dés",
+        "500 ml",
+        "Viandes"
+      ],
+      [
+        "Pains pita grec de 15 cm (6 po)",
+        "4",
+        "Boulangerie"
+      ],
+      [
+        "Huile d’olive",
+        "15 ml",
+        "Garde-manger"
+      ],
+      [
+        "Tranches de provolone",
+        "8",
+        "Produits laitiers"
+      ],
+      [
+        "Bébés épinards",
+        "250 ml",
+        "Fruits et légumes"
+      ]
+    ],
+    "steps": [
+      [
+        "Préchauffer",
+        "Préchauffer le gril à panini à puissance moyenne."
+      ],
+      [
+        "Préparer la garniture",
+        "Mélanger la crème sure avec la tapenade et la ciboulette. Incorporer le poulet."
+      ],
+      [
+        "Assembler",
+        "Badigeonner un seul côté de chacun des quatre pains d’huile d’olive. Garnir deux pains de provolone, de bébés épinards et de préparation au poulet. Fermer avec les deux autres pains, côté huilé à l’intérieur, comme indiqué sur la fiche."
+      ],
+      [
+        "Griller et couper",
+        "Déposer les pitas sur la plaque. Fermer le gril et cuire environ 4 minutes, jusqu’à ce que le fromage fonde et que le pain dore. Couper les paninis en deux."
+      ]
+    ]
+  },
+  {
+    "name": "Sandwichs Waldorf au thon",
+    "storageKey": "classeur-20261116-waldorf",
+    "category": "Lunch",
+    "origin": "home",
+    "icon": "🥪",
+    "bg": "#edf5ee",
+    "time": 15,
+    "base": 4,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-waldorf.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 15 min.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Pains plats à hamburger",
+        "4",
+        "Boulangerie"
+      ],
+      [
+        "Feuilles de laitue Boston",
+        "4",
+        "Fruits et légumes"
+      ],
+      [
+        "Mayonnaise",
+        "180 ml",
+        "Garde-manger"
+      ],
+      [
+        "Thon en conserve (170 g chacune), égoutté",
+        "2 boîtes",
+        "Poissonnerie"
+      ],
+      [
+        "Zestes de citron",
+        "15 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Persil séché",
+        "15 ml",
+        "Garde-manger"
+      ],
+      [
+        "Sel et poivre",
+        "Au goût",
+        "Garde-manger"
+      ],
+      [
+        "Pomme verte coupée en dés",
+        "1",
+        "Fruits et légumes"
+      ],
+      [
+        "Noix de Grenoble hachées",
+        "80 ml",
+        "Garde-manger"
+      ],
+      [
+        "Salade de chou (de type Saladexpress, sac de 454 g)",
+        "0.5 sac",
+        "Fruits et légumes"
+      ]
+    ],
+    "steps": [
+      [
+        "Préparer la garniture",
+        "Dans un bol, mélanger la mayonnaise, le thon, les zestes de citron, le persil séché, le sel, le poivre, la pomme, les noix et la salade de chou."
+      ],
+      [
+        "Assembler",
+        "Diviser les pains en deux. Garnir la moitié des pains d’une feuille de laitue et de salade de thon. Fermer les sandwichs."
+      ]
+    ]
+  },
+  {
+    "name": "Crème de poireaux aux poires",
+    "storageKey": "classeur-20261116-poireaux",
+    "category": "Accompagnement",
+    "origin": "home",
+    "icon": "🥣",
+    "bg": "#edf5ee",
+    "time": 40,
+    "base": 8,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-poireaux.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 20 min. Cuisson annoncée : 20 min. Rendement indiqué : 6 à 8 portions; base de calcul retenue : 8 portions. La méthode prévoit 4 à 5 min pour les poireaux puis 20 à 25 min de mijotage, malgré les 20 min de cuisson annoncées.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Grosses pommes de terre à bouillir (blanches longues ou jaunes)",
+        "4",
+        "Fruits et légumes"
+      ],
+      [
+        "Poires",
+        "3",
+        "Fruits et légumes"
+      ],
+      [
+        "Beurre",
+        "45 ml",
+        "Produits laitiers"
+      ],
+      [
+        "Blancs de poireaux émincés",
+        "3",
+        "Fruits et légumes"
+      ],
+      [
+        "Bouillon de poulet ou de légumes",
+        "2000 ml",
+        "Garde-manger"
+      ],
+      [
+        "Sel et poivre",
+        "Au goût",
+        "Garde-manger"
+      ]
+    ],
+    "steps": [
+      [
+        "Préparer",
+        "Éplucher les pommes de terre et les poires, puis les couper en cubes. Déposer dans un récipient rempli d’eau froide et réserver."
+      ],
+      [
+        "Cuire les poireaux",
+        "Faire fondre le beurre dans une casserole. Saisir les poireaux de 4 à 5 minutes, sans les colorer."
+      ],
+      [
+        "Mijoter",
+        "Ajouter les pommes de terre et les poires égouttées, le bouillon et les assaisonnements. Porter à ébullition. Laisser mijoter à découvert de 20 à 25 minutes à feu moyen."
+      ],
+      [
+        "Mixer",
+        "Transférer dans le contenant du mélangeur et mélanger jusqu’à l’obtention d’une préparation homogène."
+      ]
+    ]
+  },
+  {
+    "name": "Velouté de tomates aux noix de pin et basilic",
+    "storageKey": "classeur-20261116-tomates",
+    "category": "Accompagnement",
+    "origin": "home",
+    "icon": "🥣",
+    "bg": "#edf5ee",
+    "time": 45,
+    "base": 8,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-tomates.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 25 min. Cuisson annoncée : 20 min. Rendement indiqué : 6 à 8 portions; base de calcul retenue : 8 portions. La méthode prévoit 2 à 3 min pour les aromates puis 20 à 25 min de mijotage.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Grosses tomates italiennes",
+        "10",
+        "Fruits et légumes"
+      ],
+      [
+        "Huile d’olive",
+        "45 ml",
+        "Garde-manger"
+      ],
+      [
+        "Oignons hachés",
+        "2",
+        "Fruits et légumes"
+      ],
+      [
+        "Ail haché",
+        "10 ml",
+        "Fruits et légumes"
+      ],
+      [
+        "Noix de pin",
+        "80 ml",
+        "Garde-manger"
+      ],
+      [
+        "Farine",
+        "30 ml",
+        "Garde-manger"
+      ],
+      [
+        "Bouillon de légumes ou de poulet",
+        "1000 ml",
+        "Garde-manger"
+      ],
+      [
+        "Sucre",
+        "30 ml",
+        "Garde-manger"
+      ],
+      [
+        "Sel et poivre",
+        "Au goût",
+        "Garde-manger"
+      ],
+      [
+        "Basilic émincé",
+        "45 ml",
+        "Fruits et légumes"
+      ]
+    ],
+    "steps": [
+      [
+        "Préparer les tomates",
+        "Retirer la pelure et les pépins des tomates. La fiche renvoie à des indications supplémentaires qui ne sont pas visibles sur la photo."
+      ],
+      [
+        "Faire revenir",
+        "Chauffer l’huile à feu moyen dans une casserole. Cuire les oignons, l’ail et les noix de pin de 2 à 3 minutes, sans les colorer. Saupoudrer de farine et mélanger."
+      ],
+      [
+        "Mijoter",
+        "Incorporer les tomates, le bouillon, le sucre, le sel et le poivre, sans le basilic. Porter à ébullition. Laisser mijoter à découvert, à feu moyen, de 20 à 25 minutes."
+      ],
+      [
+        "Mixer",
+        "Transférer dans le contenant du mélangeur. Mélanger jusqu’à l’obtention d’une préparation homogène."
+      ],
+      [
+        "Servir",
+        "Garnir chaque portion de basilic émincé."
+      ]
+    ]
+  },
+  {
+    "name": "Crème de brocoli ou chou-fleur",
+    "storageKey": "classeur-20261116-brocoli",
+    "category": "Accompagnement",
+    "origin": "home",
+    "icon": "🥣",
+    "bg": "#edf5ee",
+    "time": 40,
+    "base": 12,
+    "source": "Classeur de Steeve",
+    "image": "/assets/classeur-brocoli.png",
+    "preparationSource": "Transcription de la fiche photographiée fournie par Steeve.",
+    "note": "Préparation : 15 min. Cuisson annoncée : 25 min. À CONFIRMER : la fiche porte « 12 tasses (1 L) » de bouillon, deux volumes incompatibles. Elle mentionne du lait uniquement dans la méthode, et 2 blocs de tofu soyeux sans préciser leur poids. Aucune quantité de lait ni substitution lait/tofu n’a été inventée. Image : version brocoli.  Illustration générée par IA d’après les ingrédients.",
+    "items": [
+      [
+        "Brocolis (variante chou-fleur : quantité non précisée)",
+        "3",
+        "Fruits et légumes"
+      ],
+      [
+        "Pommes de terre",
+        "6",
+        "Fruits et légumes"
+      ],
+      [
+        "Carottes",
+        "6",
+        "Fruits et légumes"
+      ],
+      [
+        "Branches de céleri",
+        "6",
+        "Fruits et légumes"
+      ],
+      [
+        "Gros oignons",
+        "3",
+        "Fruits et légumes"
+      ],
+      [
+        "Bouillon de poulet — quantité à confirmer",
+        "À confirmer : 12 tasses ou 1 L",
+        "Garde-manger"
+      ],
+      [
+        "Sel",
+        "Au goût",
+        "Garde-manger"
+      ],
+      [
+        "Poivre",
+        "Au goût",
+        "Garde-manger"
+      ],
+      [
+        "Tofu soyeux — poids des blocs non précisé",
+        "2 blocs",
+        "Garde-manger"
+      ],
+      [
+        "Herbes de Provence",
+        "Quantité non précisée",
+        "Garde-manger"
+      ]
+    ],
+    "steps": [
+      [
+        "Vérifier la fiche avant de cuisiner",
+        "La quantité de bouillon est contradictoire : « 12 tasses (1 L) ». Le lait apparaît dans la méthode sans figurer dans les ingrédients; le tofu soyeux figure dans les ingrédients sans instruction distincte. Ces points restent à confirmer."
+      ],
+      [
+        "Couper",
+        "Couper les légumes en morceaux."
+      ],
+      [
+        "Cuire — texte de la fiche",
+        "Cuire tous les ingrédients sauf le lait jusqu’à tendreté des légumes."
+      ],
+      [
+        "Mixer — texte de la fiche",
+        "Passer les légumes cuits au mélangeur avec le lait, réchauffer et servir. Servir avec du pain ou quelques croûtons."
+      ]
+    ]
+  }
+]
