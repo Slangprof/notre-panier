@@ -11,3 +11,24 @@ function arrangeRecipeCard(d){
  let nutrition=d.querySelector('#nutritionPanel');if(nutrition){let more=document.createElement('details');more.className='recipe-card-nutrition';let summary=document.createElement('summary');summary.textContent='Valeurs nutritives';more.append(summary,nutrition);right.append(more)}
  body.append(left,right);let footer=document.createElement('div');footer.className='recipe-card-footer';footer.append(...d.childNodes);d.replaceChildren(header,body,footer);
 }
+
+function recipeComment(i){
+ const comments=state.recipeComments,key=recipeIdentity(i);
+ return comments&&Object.hasOwn(comments,key)&&typeof comments[key]==='string'?comments[key]:'';
+}
+function recipeCommentsMarkup(i){
+ return `<section class="recipe-box recipe-comments" id="recipeComments" aria-labelledby="recipeCommentsTitle"><h3 id="recipeCommentsTitle">Commentaires</h3><label for="recipeCommentText" class="sr-only">Vos commentaires sur cette recette</label><textarea id="recipeCommentText" rows="5" maxlength="5000" placeholder="Vos impressions, ajustements ou idées pour la prochaine fois…" oninput="document.getElementById('recipeCommentStatus').textContent=''" onchange="saveRecipeComment(${i})">${esc(recipeComment(i))}</textarea><div class="recipe-comments-actions no-print"><button type="button" class="secondary" onclick="saveRecipeComment(${i})">Enregistrer le commentaire</button><small id="recipeCommentStatus" role="status" aria-live="polite"></small></div></section>`;
+}
+function saveRecipeComment(i){
+ if(!Number.isInteger(i)||isRecipeDeleted(i))return;
+ const field=document.getElementById('recipeCommentText'),status=document.getElementById('recipeCommentStatus');
+ if(!field||!status)return;
+ const text=field.value.trim()?field.value:'';
+ if(text===recipeComment(i))return;
+ if(!window.canModifyRecipes?.()){status.textContent=window.recipeEditBlockedReason?.()||'Modification indisponible pour le moment.';return}
+ const previous=state.recipeComments,comments={...(previous||{})},key=recipeIdentity(i);
+ if(text)comments[key]=text;else delete comments[key];
+ state.recipeComments=comments;
+ try{save();status.textContent=text?'Commentaire enregistré.':'Commentaire effacé.'}
+ catch{state.recipeComments=previous;status.textContent='Enregistrement impossible. Réessayez.'}
+}

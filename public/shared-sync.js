@@ -3,6 +3,7 @@
   let households=[];
   let activeHouseholdId=null;
   let activeRole=null;
+  let ready=false;
   let cloudVersion=0;
   let writeTimer=null;
   let writeInFlight=false;
@@ -12,7 +13,8 @@
   let statusMessage='Connexion…';
   let statusKind='';
 
-  window.canModifyRecipes=()=>activeRole==='owner'||activeRole==='member';
+  window.canModifyRecipes=()=>ready&&(!activeHouseholdId||activeRole==='owner'||activeRole==='member');
+  window.recipeEditBlockedReason=()=>!ready?'Connexion au foyer en cours. Réessayez dans un instant.':activeRole==='viewer'?'Votre accès à ce foyer est en lecture seule.':'Modification indisponible pour le moment.';
   function clone(value){return JSON.parse(JSON.stringify(value))}
   function setStatus(message,kind=''){
     statusMessage=message;
@@ -37,8 +39,6 @@
     }
   }
   function managerMarkup(){
-    const current=households.find(h=>h.id===activeHouseholdId);
-    activeRole=current?.role||null;
     return '<h2>Connexion au foyer</h2><p class="household-dialog-intro">Choisissez le foyer dont vous voulez partager les menus et les listes.</p>'+ 
       '<label for="householdSelect">Foyer utilisé</label>'+ 
       '<select id="householdSelect" aria-label="Choisir un foyer">'+
@@ -58,6 +58,7 @@
     dialog.querySelector('#householdSelect')?.addEventListener('change',event=>switchHousehold(event.target.value));
   }
   function renderBar(){
+    activeRole=households.find(h=>h.id===activeHouseholdId)?.role||null;
     mountHouseholdButton();
     renderManager();
   }
@@ -86,6 +87,7 @@
     next.plannedDesserts=[];
     delete next.householdLocations;delete next.householdPostal;next.inventory=[];next.purchaseReceipts={};next.cookedMeals={};delete next.stockUndo;delete next.planSelection;delete next.menuProposal;delete next.menuUndo;delete next.plannerNotice;delete next.plannerNeedsOverrides;
     next.weeks={};
+    delete next.recipeComments;
     delete next.listUndo;
     return next;
   }
@@ -122,7 +124,7 @@
     }catch(error){
       renderBar();
       setStatus(error.status===401?'Connexion requise.':'Synchronisation indisponible; données locales conservées.','error');
-    }
+    }finally{ready=true}
   }
   async function loadHousehold(id){
     const data=await requestJson('/api/households/'+encodeURIComponent(id)+'/state');
