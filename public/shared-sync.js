@@ -3,7 +3,6 @@
   let households=[];
   let activeHouseholdId=null;
   let activeRole=null;
-  let recipeStateLoading=true;
   let cloudVersion=0;
   let writeTimer=null;
   let writeInFlight=false;
@@ -13,7 +12,7 @@
   let statusMessage='Connexion…';
   let statusKind='';
 
-  window.canModifyRecipes=()=>!recipeStateLoading&&(!activeHouseholdId||activeRole==='owner'||activeRole==='member');
+  window.canModifyRecipes=()=>activeRole==='owner'||activeRole==='member';
   function clone(value){return JSON.parse(JSON.stringify(value))}
   function setStatus(message,kind=''){
     statusMessage=message;
@@ -38,6 +37,8 @@
     }
   }
   function managerMarkup(){
+    const current=households.find(h=>h.id===activeHouseholdId);
+    activeRole=current?.role||null;
     return '<h2>Connexion au foyer</h2><p class="household-dialog-intro">Choisissez le foyer dont vous voulez partager les menus et les listes.</p>'+ 
       '<label for="householdSelect">Foyer utilisé</label>'+ 
       '<select id="householdSelect" aria-label="Choisir un foyer">'+
@@ -57,7 +58,6 @@
     dialog.querySelector('#householdSelect')?.addEventListener('change',event=>switchHousehold(event.target.value));
   }
   function renderBar(){
-    activeRole=households.find(h=>h.id===activeHouseholdId)?.role||null;
     mountHouseholdButton();
     renderManager();
   }
@@ -86,7 +86,6 @@
     next.plannedDesserts=[];
     delete next.householdLocations;delete next.householdPostal;next.inventory=[];next.purchaseReceipts={};next.cookedMeals={};delete next.stockUndo;delete next.planSelection;delete next.menuProposal;delete next.menuUndo;delete next.plannerNotice;delete next.plannerNeedsOverrides;
     next.weeks={};
-    delete next.recipeComments;delete next.deletedRecipeKeys;
     delete next.listUndo;
     return next;
   }
@@ -96,7 +95,6 @@
     localStorage.setItem('panier-v1',JSON.stringify(state));
     if(activeHouseholdId)localStorage.setItem('panier-household-'+activeHouseholdId,JSON.stringify(state));
     render();
-    refreshRecipeAccess();
   }
   async function requestJson(url,options){
     const response=await fetch(url,{...options,headers:{'content-type':'application/json',...(options?.headers||{})}});
@@ -105,7 +103,6 @@
     return data;
   }
   async function bootstrap(preferredId){
-    recipeStateLoading=true;refreshRecipeAccess();
     try{
       const data=await requestJson('/api/bootstrap');
       households=data.households||[];
@@ -121,11 +118,11 @@
         cloudVersion=data.state?.version||0;
         if(data.state?.payload){hideImport();applyCloud(data.state.payload);setStatus('Données partagées à jour.','ok')}
         else{showImport();setStatus('Foyer prêt pour l’importation.')}
-      }else await loadHousehold(activeHouseholdId);
+      }else await switchHousehold(activeHouseholdId);
     }catch(error){
       renderBar();
       setStatus(error.status===401?'Connexion requise.':'Synchronisation indisponible; données locales conservées.','error');
-    }finally{recipeStateLoading=false;refreshRecipeAccess()}
+    }
   }
   async function loadHousehold(id){
     const data=await requestJson('/api/households/'+encodeURIComponent(id)+'/state');
@@ -142,7 +139,7 @@
     }
   }
   function scheduleWrite(){
-    if(!activeHouseholdId||!['owner','member'].includes(activeRole)||recipeStateLoading||conflict)return;
+    if(!activeHouseholdId||activeRole==='viewer'||conflict)return;
     dirty=true;
     setStatus('Enregistrement…');
     clearTimeout(writeTimer);
@@ -180,15 +177,12 @@
   };
   window.switchHousehold=async function(id){
     if(!id||id===activeHouseholdId)return;
-    if(dirty&&!conflict)await pushState();
-    if(dirty||writeInFlight||conflict){setStatus('Enregistrez ou rechargez les données de ce foyer avant d’en changer.','error');renderManager();return}
-    recipeStateLoading=true;document.getElementById('detail')?.close();
     if(activeHouseholdId)localStorage.setItem('panier-household-'+activeHouseholdId,JSON.stringify(state));
     activeHouseholdId=id;
     localStorage.setItem('panier-active-household',id);
     renderBar();
     setStatus('Chargement…');
-    try{await loadHousehold(id)}catch{activeRole=null;setStatus('Impossible de charger ce foyer.','error')}finally{recipeStateLoading=false;refreshRecipeAccess()}
+    try{await loadHousehold(id)}catch{setStatus('Impossible de charger ce foyer.','error')}
   };
   window.saveHouseholdManager=async function(){
     if(activeHouseholdId)localStorage.setItem('panier-active-household',activeHouseholdId);
