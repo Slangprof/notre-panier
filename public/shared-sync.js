@@ -1,4 +1,65 @@
 (function(){
+  // Partage avec Valérie désactivé pour l'instant : les données restent sur cet appareil.
+  // Pour le réactiver plus tard : définir window.PANIER_SYNC_ENABLED=true avant le chargement de ce fichier.
+  if(window.PANIER_SYNC_ENABLED!==true){
+    window.canModifyRecipes=()=>true;
+    window.recipeEditBlockedReason=()=>'';
+    const dateStamp=()=>new Date().toISOString().slice(0,10);
+    function mountBackupButton(){
+      const slot=document.getElementById('householdHeaderSlot');
+      if(!slot||document.getElementById('backupNavButton'))return;
+      const button=document.createElement('button');
+      button.id='backupNavButton';button.type='button';button.className='household-nav-button';
+      button.textContent='Sauvegarde';button.addEventListener('click',openBackupDialog);
+      slot.appendChild(button);
+    }
+    function openBackupDialog(){
+      let dialog=document.getElementById('backupDialog');
+      if(!dialog){dialog=document.createElement('dialog');dialog.id='backupDialog';dialog.className='household-dialog household-manager-dialog';document.body.appendChild(dialog)}
+      dialog.innerHTML='<h2>Sauvegarde de vos données</h2><p class="household-dialog-intro">Vos menus, listes, commentaires et recettes supprimées sont gardés sur cet appareil. Téléchargez une sauvegarde de temps en temps : c’est la seule copie de vos données.</p>'+
+        '<div class="household-manager-actions"><button type="button" class="primary" id="backupDownload">Télécharger une sauvegarde</button>'+
+        '<button type="button" class="secondary" id="backupRestore">Restaurer une sauvegarde</button></div>'+
+        '<input type="file" id="backupFile" accept="application/json,.json" hidden>'+
+        '<p class="shared-household-status" id="backupStatus" role="status" aria-live="polite"></p>'+
+        '<div id="backupConfirm" hidden><p><strong>Remplacer les données de cet appareil par cette sauvegarde ?</strong> Les données actuelles seront d’abord mises de côté dans ce navigateur.</p><div class="household-dialog-actions"><button type="button" class="secondary" id="backupCancel">Annuler</button><button type="button" class="primary" id="backupApply">Oui, restaurer</button></div></div>'+
+        '<div class="household-dialog-actions"><button type="button" class="secondary" id="backupClose">Fermer</button></div>';
+      const status=dialog.querySelector('#backupStatus'),file=dialog.querySelector('#backupFile'),confirmBox=dialog.querySelector('#backupConfirm');
+      let incoming=null;
+      dialog.querySelector('#backupClose').onclick=()=>dialog.close();
+      dialog.querySelector('#backupDownload').onclick=()=>{
+        const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),state},null,2)],{type:'application/json'});
+        const url=URL.createObjectURL(blob),a=document.createElement('a');
+        a.href=url;a.download='notre-panier-sauvegarde-'+dateStamp()+'.json';a.click();
+        setTimeout(()=>URL.revokeObjectURL(url),1000);
+        status.textContent='Sauvegarde téléchargée.';
+      };
+      dialog.querySelector('#backupRestore').onclick=()=>{confirmBox.hidden=true;status.textContent='';file.value='';file.click()};
+      file.onchange=async()=>{
+        const f=file.files[0];if(!f)return;
+        try{
+          const data=JSON.parse(await f.text());
+          const candidate=data&&typeof data==='object'&&data.state&&typeof data.state==='object'?data.state:data;
+          if(!candidate||typeof candidate!=='object'||!Array.isArray(candidate.menu))throw Error('invalid');
+          incoming=candidate;confirmBox.hidden=false;
+          status.textContent='Fichier lu : '+f.name+(data.exportedAt?' (sauvegarde du '+String(data.exportedAt).slice(0,10)+')':'')+'.';
+        }catch{incoming=null;confirmBox.hidden=true;status.textContent='Ce fichier n’est pas une sauvegarde valide de Notre Panier.'}
+      };
+      dialog.querySelector('#backupCancel').onclick=()=>{incoming=null;confirmBox.hidden=true;status.textContent='Restauration annulée.'};
+      dialog.querySelector('#backupApply').onclick=()=>{
+        if(!incoming)return;
+        try{
+          try{localStorage.setItem('panier-avant-restauration',JSON.stringify(state))}catch{}
+          state=incoming;save();incoming=null;confirmBox.hidden=true;
+          dialog.close();render();
+        }catch{status.textContent='La restauration a échoué. Vos données actuelles n’ont pas été modifiées.'}
+      };
+      dialog.showModal();
+    }
+    const baseRender=render;
+    render=function(){pruneDeletedRecipeSelections();baseRender();mountBackupButton()};
+    mountBackupButton();
+    return;
+  }
   const localSave=save;
   let households=[];
   let activeHouseholdId=null;
